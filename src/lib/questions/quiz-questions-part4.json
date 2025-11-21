@@ -1,0 +1,964 @@
+{
+  "questions": [
+    {
+      "question": "Noise control rule in India:",
+      "options": [
+        "Noise Pollution (Regulation & Control) Rules 2000",
+        "Air Act 1981",
+        "Water Act 1974",
+        "Environment Act 1986"
+      ],
+      "answer": "Noise Pollution (Regulation & Control) Rules 2000"
+    },
+    {
+      "question": "Sound barriers reduce:",
+      "options": [
+        "Air pollution",
+        "Highway noise",
+        "Water pollution",
+        "Light pollution"
+      ],
+      "answer": "Highway noise"
+    },
+    {
+      "question": "Earplugs used for:",
+      "options": [
+        "Occupational safety",
+        "Listening to music",
+        "Fashion",
+        "Blocking all sound"
+      ],
+      "answer": "Occupational safety"
+    },
+    {
+      "question": "Trees help by:",
+      "options": [
+        "Absorbing sound",
+        "Reflecting sound",
+        "Amplifying sound",
+        "Creating noise"
+      ],
+      "answer": "Absorbing sound"
+    },
+    {
+      "question": "Behavioural control includes:",
+      "options": [
+        "Using louder horns",
+        "Playing loud music",
+        "Reduce honking",
+        "Building sound walls"
+      ],
+      "answer": "Reduce honking"
+    },
+    {
+      "question": "Soil pollution involves:",
+      "options": [
+        "Xenobiotic chemicals",
+        "Natural minerals",
+        "Organic matter",
+        "Water"
+      ],
+      "answer": "Xenobiotic chemicals"
+    },
+    {
+      "question": "Major cause:",
+      "options": [
+        "Agriculture",
+        "Industrial activity",
+        "Natural processes",
+        "Volcanic eruptions"
+      ],
+      "answer": "Industrial activity"
+    },
+    {
+      "question": "Soil pollutants include:",
+      "options": [
+        "Oxygen, Nitrogen",
+        "Water, Air",
+        "Metals, salts, hydrocarbons",
+        "Organic matter"
+      ],
+      "answer": "Metals, salts, hydrocarbons"
+    },
+    {
+      "question": "Construction sites release:",
+      "options": [
+        "Dust <10 microns",
+        "Clean air",
+        "Nutrients",
+        "Organic matter"
+      ],
+      "answer": "Dust <10 microns"
+    },
+    {
+      "question": "Agricultural cause:",
+      "options": [
+        "Crop rotation",
+        "Organic farming",
+        "Pesticides & fertilizers",
+        "Afforestation"
+      ],
+      "answer": "Pesticides & fertilizers"
+    },
+    {
+      "question": "Landfills cause:",
+      "options": [
+        "Leachate contamination",
+        "Soil enrichment",
+        "Improved soil structure",
+        "Increased fertility"
+      ],
+      "answer": "Leachate contamination"
+    },
+    {
+      "question": "Natural pollutants include:",
+      "options": [
+        "Pesticides",
+        "Perchlorate formation",
+        "Heavy metals from industry",
+        "Plastic waste"
+      ],
+      "answer": "Perchlorate formation"
+    },
+    {
+      "question": "Humans exposed through:",
+      "options": [
+        "Inhalation, ingestion, skin",
+        "Only breathing",
+        "Only eating",
+        "Only touching"
+      ],
+      "answer": "Inhalation, ingestion, skin"
+    },
+    {
+      "question": "Soil pollution affects plants by:",
+      "options": [
+        "Increasing growth",
+        "Improving nutrient uptake",
+        "Reducing soil fertility",
+        "Making them healthier"
+      ],
+      "answer": "Reducing soil fertility"
+    },
+    {
+      "question": "Soil erosion increases due to:",
+      "options": [
+        "Loss of microbes",
+        "More organic matter",
+        "Better soil structure",
+        "Presence of plants"
+      ],
+      "answer": "Loss of microbes"
+    },
+    {
+      "question": "Toxic dust leads to:",
+      "options": [
+        "Better health",
+        "Improved immunity",
+        "Respiratory issues",
+        "Stronger lungs"
+      ],
+      "answer": "Respiratory issues"
+    },
+    {
+      "question": "Groundwater contamination leads to:",
+      "options": [
+        "Arsenic poisoning",
+        "Cleaner drinking water",
+        "Health benefits",
+        "No effect on health"
+      ],
+      "answer": "Arsenic poisoning"
+    },
+    {
+      "question": "Best solution:",
+      "options": [
+        "Use more chemical fertilizers",
+        "Reduce chemical fertilizers",
+        "Increase industrial waste",
+        "Deforestation"
+      ],
+      "answer": "Reduce chemical fertilizers"
+    },
+    {
+      "question": "Afforestation improves:",
+      "options": [
+        "Water table + soil structure",
+        "Soil pollution",
+        "Erosion",
+        "Desertification"
+      ],
+      "answer": "Water table + soil structure"
+    },
+    {
+      "question": "Reuse & recycle helps by:",
+      "options": [
+        "Reducing landfill waste",
+        "Increasing waste",
+        "Consuming more resources",
+        "Creating more pollution"
+      ],
+      "answer": "Reducing landfill waste"
+    },
+    {
+      "question": "PAHs come from:",
+      "options": [
+        "Plants",
+        "Animals",
+        "Construction dust",
+        "Water"
+      ],
+      "answer": "Construction dust"
+    },
+    {
+      "question": "Asbestos released during:",
+      "options": [
+        "Construction of new buildings",
+        "Demolition of old buildings",
+        "Farming",
+        "Painting"
+      ],
+      "answer": "Demolition of old buildings"
+    },
+    {
+      "question": "Heavy metals include:",
+      "options": [
+        "Pb, Hg, As",
+        "Na, K, Ca",
+        "O, N, C",
+        "Fe, Mg, Zn"
+      ],
+      "answer": "Pb, Hg, As"
+    },
+    {
+      "question": "Children risk due to:",
+      "options": [
+        "Healthy eating habits",
+        "Soil ingestion",
+        "Playing indoors",
+        "Drinking clean water"
+      ],
+      "answer": "Soil ingestion"
+    },
+    {
+      "question": "Bioremediation uses:",
+      "options": [
+        "Chemicals",
+        "Heavy machinery",
+        "Bacteria & plants",
+        "Fire"
+      ],
+      "answer": "Bacteria & plants"
+    },
+    {
+      "question": "Solid waste includes:",
+      "options": [
+        "Non-liquid, non-gas waste",
+        "Only liquid waste",
+        "Only gaseous waste",
+        "Only hazardous waste"
+      ],
+      "answer": "Non-liquid, non-gas waste"
+    },
+    {
+      "question": "MSW means:",
+      "options": [
+        "Medical Solid Waste",
+        "Mining Solid Waste",
+        "Municipal Solid Waste",
+        "Manufacturing Solid Waste"
+      ],
+      "answer": "Municipal Solid Waste"
+    },
+    {
+      "question": "Hazardous waste is:",
+      "options": [
+        "Safe to handle",
+        "Toxic, reactive, flammable",
+        "Biodegradable",
+        "Compostable"
+      ],
+      "answer": "Toxic, reactive, flammable"
+    },
+    {
+      "question": "Waste management focuses on:",
+      "options": [
+        "Safe disposal",
+        "Creating more waste",
+        "Ignoring waste",
+        "Dumping anywhere"
+      ],
+      "answer": "Safe disposal"
+    },
+    {
+      "question": "Waste reduction emphasizes:",
+      "options": [
+        "Generate, use, throw",
+        "Burn, dump, bury",
+        "Reduce, reuse, recycle",
+        "Collect, transport, dispose"
+      ],
+      "answer": "Reduce, reuse, recycle"
+    },
+    {
+      "question": "IWM first priority:",
+      "options": [
+        "Pollution prevention",
+        "Disposal",
+        "Treatment",
+        "Collection"
+      ],
+      "answer": "Pollution prevention"
+    },
+    {
+      "question": "Open dumps are:",
+      "options": [
+        "Managed landfills",
+        "Recycling centers",
+        "Uncontrolled waste pits",
+        "Composting facilities"
+      ],
+      "answer": "Uncontrolled waste pits"
+    },
+    {
+      "question": "Sanitary landfill uses:",
+      "options": [
+        "Daily clay/plastic cover",
+        "No cover",
+        "Open burning",
+        "Dumping in water"
+      ],
+      "answer": "Daily clay/plastic cover"
+    },
+    {
+      "question": "Landfill gas:",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Methane",
+        "Hydrogen"
+      ],
+      "answer": "Methane"
+    },
+    {
+      "question": "Leachate is:",
+      "options": [
+        "Clean rainwater",
+        "Contaminated water from waste",
+        "Treated wastewater",
+        "Drinking water"
+      ],
+      "answer": "Contaminated water from waste"
+    },
+    {
+      "question": "Hazardous detoxification includes:",
+      "options": [
+        "Physical, chemical, biological methods",
+        "Dumping in ocean",
+        "Burning in open air",
+        "Mixing with regular waste"
+      ],
+      "answer": "Physical, chemical, biological methods"
+    },
+    {
+      "question": "Cyclodextrin used for:",
+      "options": [
+        "Removing colors",
+        "Removing odors",
+        "Removing toxins from soil",
+        "Increasing toxins"
+      ],
+      "answer": "Removing toxins from soil"
+    },
+    {
+      "question": "Nanomagnets remove:",
+      "options": [
+        "Air",
+        "Oil & pollutants",
+        "Nutrients",
+        "Gases"
+      ],
+      "answer": "Oil & pollutants"
+    },
+    {
+      "question": "Bioremediation uses:",
+      "options": [
+        "Bacteria & enzymes",
+        "Chemicals",
+        "Fire",
+        "Landfills"
+      ],
+      "answer": "Bacteria & enzymes"
+    },
+    {
+      "question": "Phytoremediation uses:",
+      "options": [
+        "Animals",
+        "Fungi",
+        "Plants",
+        "Chemicals"
+      ],
+      "answer": "Plants"
+    },
+    {
+      "question": "Plasma torch reaches:",
+      "options": [
+        "Room temperature",
+        "Very high temperature",
+        "Freezing temperature",
+        "Boiling point of water"
+      ],
+      "answer": "Very high temperature"
+    },
+    {
+      "question": "Deep-well disposal stores waste:",
+      "options": [
+        "In porous rocks underground",
+        "On the surface",
+        "In the ocean",
+        "In the atmosphere"
+      ],
+      "answer": "In porous rocks underground"
+    },
+    {
+      "question": "Surface impoundments are:",
+      "options": [
+        "Underground tanks",
+        "Mountain-top storage",
+        "Lined lagoons",
+        "Unlined pits"
+      ],
+      "answer": "Lined lagoons"
+    },
+    {
+      "question": "Waste minimisation includes:",
+      "options": [
+        "Bulk buying, avoiding disposables",
+        "Using single-use items",
+        "Buying individually wrapped items",
+        "Generating more waste"
+      ],
+      "answer": "Bulk buying, avoiding disposables"
+    },
+    {
+      "question": "Biomimicry example:",
+      "options": [
+        "Landfilling",
+        "Incineration",
+        "Kalundborg industrial symbiosis",
+        "Open dumping"
+      ],
+      "answer": "Kalundborg industrial symbiosis"
+    },
+    {
+      "question": "Thermal pollution is:",
+      "options": [
+        "Temperature change in water bodies",
+        "Cooling of water bodies",
+        "Freezing of water bodies",
+        "No change in temperature"
+      ],
+      "answer": "Temperature change in water bodies"
+    },
+    {
+      "question": "Caused mainly by:",
+      "options": [
+        "Agriculture",
+        "Domestic sewage",
+        "Industrial & power plant discharge",
+        "Natural sources"
+      ],
+      "answer": "Industrial & power plant discharge"
+    },
+    {
+      "question": "Cooling water discharge ~:",
+      "options": [
+        "0-10°C",
+        "40–50°C",
+        "90-100°C",
+        "20-30°C"
+      ],
+      "answer": "40–50°C"
+    },
+    {
+      "question": "Even 1°C increase causes:",
+      "options": [
+        "Lower dissolved oxygen",
+        "Higher dissolved oxygen",
+        "No change in dissolved oxygen",
+        "Solidification of water"
+      ],
+      "answer": "Lower dissolved oxygen"
+    },
+    {
+      "question": "Thermal shock leads to:",
+      "options": [
+        "Fish growth",
+        "Fish reproduction",
+        "Sudden fish deaths",
+        "No effect on fish"
+      ],
+      "answer": "Sudden fish deaths"
+    },
+    {
+      "question": "Higher temp increases:",
+      "options": [
+        "Toxicity of chemicals",
+        "Beneficial bacteria",
+        "Oxygen levels",
+        "Fish population"
+      ],
+      "answer": "Toxicity of chemicals"
+    },
+    {
+      "question": "Eutrophication increases due to:",
+      "options": [
+        "Fish growth",
+        "Algal blooms",
+        "Clear water",
+        "More oxygen"
+      ],
+      "answer": "Algal blooms"
+    },
+    {
+      "question": "Warm water favors:",
+      "options": [
+        "Native species",
+        "Cold water fish",
+        "Invasive species",
+        "All species equally"
+      ],
+      "answer": "Invasive species"
+    },
+    {
+      "question": "Cooling ponds help by:",
+      "options": [
+        "Dissipating heat",
+        "Increasing heat",
+        "Storing hot water",
+        "Generating electricity"
+      ],
+      "answer": "Dissipating heat"
+    },
+    {
+      "question": "Cooling towers cool by:",
+      "options": [
+        "Conduction",
+        "Convection",
+        "Evaporation",
+        "Radiation"
+      ],
+      "answer": "Evaporation"
+    },
+    {
+      "question": "Spray ponds use:",
+      "options": [
+        "Droplet evaporation",
+        "Submerging pipes",
+        "Ice",
+        "Fans only"
+      ],
+      "answer": "Droplet evaporation"
+    },
+    {
+      "question": "Artificial lakes used for:",
+      "options": [
+        "Drinking water",
+        "Heat dissipation",
+        "Fishing only",
+        "Boating only"
+      ],
+      "answer": "Heat dissipation"
+    },
+    {
+      "question": "Deforestation raises:",
+      "options": [
+        "Groundwater level",
+        "Air quality",
+        "Water temperature",
+        "Soil fertility"
+      ],
+      "answer": "Water temperature"
+    },
+    {
+      "question": "Regulation needed to:",
+      "options": [
+        "Limit discharge temperature",
+        "Increase discharge temperature",
+        "Ban all discharge",
+        "Encourage hot water discharge"
+      ],
+      "answer": "Limit discharge temperature"
+    },
+    {
+      "question": "Thermal pollution increases:",
+      "options": [
+        "Fish health",
+        "Water purity",
+        "Disease risk in water",
+        "Oxygen levels"
+      ],
+      "answer": "Disease risk in water"
+    },
+    {
+      "question": "Water pollution makes water:",
+      "options": [
+        "Unusable",
+        "More potable",
+        "Healthier",
+        "Tastier"
+      ],
+      "answer": "Unusable"
+    },
+    {
+      "question": "Point source example:",
+      "options": [
+        "Agricultural runoff",
+        "Urban runoff",
+        "Oil spill",
+        "Acid rain"
+      ],
+      "answer": "Oil spill"
+    },
+    {
+      "question": "Non-point source example:",
+      "options": [
+        "Factory discharge pipe",
+        "Agricultural runoff",
+        "Sewage treatment plant outlet",
+        "Oil tanker leak"
+      ],
+      "answer": "Agricultural runoff"
+    },
+    {
+      "question": "Groundwater polluted by:",
+      "options": [
+        "Septic tanks, landfills",
+        "Rainwater",
+        "Rivers",
+        "Oceans"
+      ],
+      "answer": "Septic tanks, landfills"
+    },
+    {
+      "question": "Surface water polluted by:",
+      "options": [
+        "Underground aquifers",
+        "Glaciers",
+        "Sewage & industrial effluents",
+        "Pure rainwater"
+      ],
+      "answer": "Sewage & industrial effluents"
+    },
+    {
+      "question": "Organic pollutants include:",
+      "options": [
+        "Detergents, hydrocarbons",
+        "Heavy metals",
+        "Salts",
+        "Acids"
+      ],
+      "answer": "Detergents, hydrocarbons"
+    },
+    {
+      "question": "Nutrient pollution causes:",
+      "options": [
+        "Clear water",
+        "Less plant growth",
+        "Algal blooms",
+        "Higher oxygen levels"
+      ],
+      "answer": "Algal blooms"
+    },
+    {
+      "question": "Heavy metals include:",
+      "options": [
+        "Sodium, potassium",
+        "Lead, mercury",
+        "Oxygen, nitrogen",
+        "Carbon, hydrogen"
+      ],
+      "answer": "Lead, mercury"
+    },
+    {
+      "question": "Pathogens cause:",
+      "options": [
+        "Cholera, typhoid",
+        "Cancer",
+        "Asthma",
+        "Allergies"
+      ],
+      "answer": "Cholera, typhoid"
+    },
+    {
+      "question": "Macroscopic pollutants include:",
+      "options": [
+        "Bacteria",
+        "Viruses",
+        "Trash & debris",
+        "Dissolved chemicals"
+      ],
+      "answer": "Trash & debris"
+    },
+    {
+      "question": "Thermal pollution causes:",
+      "options": [
+        "Water cooling",
+        "Temperature increase",
+        "No temperature change",
+        "Water freezing"
+      ],
+      "answer": "Temperature increase"
+    },
+    {
+      "question": "Radioactive waste comes from:",
+      "options": [
+        "Nuclear power plants",
+        "Hospitals",
+        "Farms",
+        "Households"
+      ],
+      "answer": "Nuclear power plants"
+    },
+    {
+      "question": "BOD increases when:",
+      "options": [
+        "Organic matter decreases",
+        "Water is clean",
+        "Organic matter increases",
+        "Oxygen increases"
+      ],
+      "answer": "Organic matter increases"
+    },
+    {
+      "question": "Biomagnification happens with:",
+      "options": [
+        "Nutrients",
+        "DDT",
+        "Oxygen",
+        "Carbon dioxide"
+      ],
+      "answer": "DDT"
+    },
+    {
+      "question": "Eutrophication results in:",
+      "options": [
+        "High oxygen levels",
+        "Clear water",
+        "Oxygen depletion",
+        "Fewer plants"
+      ],
+      "answer": "Oxygen depletion"
+    },
+    {
+      "question": "Food chain disrupted by:",
+      "options": [
+        "Toxin accumulation",
+        "More nutrients",
+        "Cleaner water",
+        "More sunlight"
+      ],
+      "answer": "Toxin accumulation"
+    },
+    {
+      "question": "Control method:",
+      "options": [
+        "Excessive fertilizer use",
+        "Dumping waste in rivers",
+        "Judicious fertilizer use",
+        "Ignoring pollution"
+      ],
+      "answer": "Judicious fertilizer use"
+    },
+    {
+      "question": "Sewage overflow prevented by:",
+      "options": [
+        "Combined drains",
+        "Separate drains",
+        "No drains",
+        "Dumping on streets"
+      ],
+      "answer": "Separate drains"
+    },
+    {
+      "question": "Planting trees reduces:",
+      "options": [
+        "Runoff",
+        "Infiltration",
+        "Groundwater level",
+        "Air quality"
+      ],
+      "answer": "Runoff"
+    },
+    {
+      "question": "Industrial effluents include:",
+      "options": [
+        "Clean water",
+        "Nutrients",
+        "Toxic chemicals & acids",
+        "Organic matter only"
+      ],
+      "answer": "Toxic chemicals & acids"
+    },
+    {
+      "question": "Only ___% of Earth's water is freshwater:",
+      "options": [
+        "2.5%",
+        "10%",
+        "50%",
+        "97.5%"
+      ],
+      "answer": "2.5%"
+    },
+    {
+      "question": "Major water use:",
+      "options": [
+        "Industry",
+        "Domestic",
+        "Agriculture (70%)",
+        "Recreation"
+      ],
+      "answer": "Agriculture (70%)"
+    },
+    {
+      "question": "Water scarcity caused by:",
+      "options": [
+        "Over-extraction",
+        "Heavy rainfall",
+        "Afforestation",
+        "Water conservation"
+      ],
+      "answer": "Over-extraction"
+    },
+    {
+      "question": "IWRM means:",
+      "options": [
+        "Industrial Water Resource Management",
+        "Indian Water Resource Management",
+        "Integrated water resources management",
+        "International Water Regulations Management"
+      ],
+      "answer": "Integrated water resources management"
+    },
+    {
+      "question": "Rainwater harvesting collects:",
+      "options": [
+        "Seawater",
+        "Rooftop & surface runoff",
+        "Groundwater",
+        "River water"
+      ],
+      "answer": "Rooftop & surface runoff"
+    },
+    {
+      "question": "Drip irrigation reduces:",
+      "options": [
+        "Evaporation loss",
+        "Crop yield",
+        "Water efficiency",
+        "Soil moisture"
+      ],
+      "answer": "Evaporation loss"
+    },
+    {
+      "question": "Water-efficient appliances include:",
+      "options": [
+        "Standard showers",
+        "Single-flush toilets",
+        "Dual-flush toilets",
+        "Leaky faucets"
+      ],
+      "answer": "Dual-flush toilets"
+    },
+    {
+      "question": "Recycling wastewater used for:",
+      "options": [
+        "Irrigation & industry",
+        "Drinking",
+        "Cooking",
+        "Bathing"
+      ],
+      "answer": "Irrigation & industry"
+    },
+    {
+      "question": "Watershed management includes:",
+      "options": [
+        "Deforestation",
+        "Afforestation & check dams",
+        "Urbanization",
+        "Overgrazing"
+      ],
+      "answer": "Afforestation & check dams"
+    },
+    {
+      "question": "Smart water grids use:",
+      "options": [
+        "Manual readings",
+        "Estimations",
+        "Sensors for real-time monitoring",
+        "No monitoring"
+      ],
+      "answer": "Sensors for real-time monitoring"
+    },
+    {
+      "question": "Greywater reuse used for:",
+      "options": [
+        "Gardening",
+        "Drinking",
+        "Cooking",
+        "Washing dishes"
+      ],
+      "answer": "Gardening"
+    },
+    {
+      "question": "Jal Shakti Abhiyan focuses on:",
+      "options": [
+        "Building large dams",
+        "Rainwater harvesting",
+        "Inter-linking of rivers",
+        "Water privatization"
+      ],
+      "answer": "Rainwater harvesting"
+    },
+    {
+      "question": "PMKSY focuses on:",
+      "options": [
+        "More Crop Per Drop",
+        "Har Khet Ko Pani",
+        "\"Per Drop More Crop\"",
+        "Both B and C"
+      ],
+      "answer": "\"Per Drop More Crop\""
+    },
+    {
+      "question": "SDG 6 refers to:",
+      "options": [
+        "Clean water & sanitation",
+        "No poverty",
+        "Quality education",
+        "Gender equality"
+      ],
+      "answer": "Clean water & sanitation"
+    },
+    {
+      "question": "Water conservation needed because:",
+      "options": [
+        "Supply > demand",
+        "Water is infinite",
+        "Demand > supply",
+        "It is not needed"
+      ],
+      "answer": "Demand > supply"
+    },
+    {
+      "question": "EIA is carried out before a project begins:",
+      "options": [
+        "True",
+        "False",
+        "Sometimes",
+        "Only for small projects"
+      ],
+      "answer": "True"
+    }
+  ]
+}

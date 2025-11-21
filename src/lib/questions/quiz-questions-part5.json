@@ -1,0 +1,984 @@
+{
+  "questions": [
+    {
+      "question": "Main aim of EIA is:",
+      "options": [
+        "To approve all projects",
+        "Identify & mitigate environmental impacts",
+        "To delay projects",
+        "To increase project cost"
+      ],
+      "answer": "Identify & mitigate environmental impacts"
+    },
+    {
+      "question": "EIA includes which factors?",
+      "options": [
+        "Only economic",
+        "Only environmental",
+        "Social, cultural & human health",
+        "Only technical"
+      ],
+      "answer": "Social, cultural & human health"
+    },
+    {
+      "question": "Screening decides:",
+      "options": [
+        "Whether EIA is required",
+        "The project design",
+        "The project budget",
+        "The project location"
+      ],
+      "answer": "Whether EIA is required"
+    },
+    {
+      "question": "Scoping prepares:",
+      "options": [
+        "The final decision",
+        "The budget",
+        "Terms of Reference (ToR)",
+        "The construction plan"
+      ],
+      "answer": "Terms of Reference (ToR)"
+    },
+    {
+      "question": "Impact assessment predicts:",
+      "options": [
+        "Only positive impacts",
+        "Magnitude & significance of impacts",
+        "Only negative impacts",
+        "The weather"
+      ],
+      "answer": "Magnitude & significance of impacts"
+    },
+    {
+      "question": "Mitigation hierarchy begins with:",
+      "options": [
+        "Avoid the impact",
+        "Compensate for the impact",
+        "Reduce the impact",
+        "Ignore the impact"
+      ],
+      "answer": "Avoid the impact"
+    },
+    {
+      "question": "EMP stands for:",
+      "options": [
+        "Environmental Mitigation Plan",
+        "Environmental Monitoring Program",
+        "Environmental Management Plan",
+        "Ecological Management Protocol"
+      ],
+      "answer": "Environmental Management Plan"
+    },
+    {
+      "question": "Public consultation includes:",
+      "options": [
+        "Public hearings",
+        "Secret meetings",
+        "Only expert opinions",
+        "Government decisions only"
+      ],
+      "answer": "Public hearings"
+    },
+    {
+      "question": "Review of EIA is done by:",
+      "options": [
+        "The project proponent",
+        "Expert committees / regulators",
+        "The public",
+        "A single person"
+      ],
+      "answer": "Expert committees / regulators"
+    },
+    {
+      "question": "Monitoring checks:",
+      "options": [
+        "The project budget",
+        "The project timeline",
+        "Effectiveness of mitigation",
+        "Public opinion"
+      ],
+      "answer": "Effectiveness of mitigation"
+    },
+    {
+      "question": "Checklist method is:",
+      "options": [
+        "Simple & qualitative",
+        "Complex & quantitative",
+        "Very detailed",
+        "Never used"
+      ],
+      "answer": "Simple & qualitative"
+    },
+    {
+      "question": "Leopold matrix is used in:",
+      "options": [
+        "Checklist method",
+        "Overlay method",
+        "Matrix method",
+        "Network analysis"
+      ],
+      "answer": "Matrix method"
+    },
+    {
+      "question": "Network analysis shows:",
+      "options": [
+        "Only direct impacts",
+        "Cause–effect relationships",
+        "A list of impacts",
+        "Project cost"
+      ],
+      "answer": "Cause–effect relationships"
+    },
+    {
+      "question": "Modeling is:",
+      "options": [
+        "A qualitative guess",
+        "A physical model",
+        "Quantitative prediction tool",
+        "A simple drawing"
+      ],
+      "answer": "Quantitative prediction tool"
+    },
+    {
+      "question": "Weighted checklist includes:",
+      "options": [
+        "Numerical weights",
+        "No scoring",
+        "Only yes/no answers",
+        "Qualitative descriptions only"
+      ],
+      "answer": "Numerical weights"
+    },
+    {
+      "question": "Example of indirect impact:",
+      "options": [
+        "Noise from construction",
+        "Road → deforestation → erosion",
+        "Displacement of people",
+        "Air pollution from factory"
+      ],
+      "answer": "Road → deforestation → erosion"
+    },
+    {
+      "question": "Mitigation includes:",
+      "options": [
+        "Increasing the impact",
+        "Ignoring the impact",
+        "Restoration & compensation",
+        "Only monitoring"
+      ],
+      "answer": "Restoration & compensation"
+    },
+    {
+      "question": "EMP includes:",
+      "options": [
+        "Monitoring plan + emergency response",
+        "Only budget",
+        "Only timeline",
+        "Only list of impacts"
+      ],
+      "answer": "Monitoring plan + emergency response"
+    },
+    {
+      "question": "Scoping identifies:",
+      "options": [
+        "The final solution",
+        "All possible impacts",
+        "Key issues to study",
+        "The project team"
+      ],
+      "answer": "Key issues to study"
+    },
+    {
+      "question": "Positive impact example:",
+      "options": [
+        "Pollution",
+        "Employment increase",
+        "Habitat loss",
+        "Noise"
+      ],
+      "answer": "Employment increase"
+    },
+    {
+      "question": "EIA promotes:",
+      "options": [
+        "Sustainable development",
+        "Unsustainable development",
+        "Rapid industrialization",
+        "Environmental degradation"
+      ],
+      "answer": "Sustainable development"
+    },
+    {
+      "question": "Cumulative impacts are better captured by:",
+      "options": [
+        "Checklist method",
+        "Matrix method",
+        "Network analysis",
+        "Ad hoc method"
+      ],
+      "answer": "Network analysis"
+    },
+    {
+      "question": "Air modeling uses:",
+      "options": [
+        "Physical models",
+        "Gaussian plume models",
+        "Simple charts",
+        "Hand drawings"
+      ],
+      "answer": "Gaussian plume models"
+    },
+    {
+      "question": "EIA uses GIS for:",
+      "options": [
+        "Mapping impacts",
+        "Calculating budget",
+        "Writing report",
+        "Public speaking"
+      ],
+      "answer": "Mapping impacts"
+    },
+    {
+      "question": "Mining EIA includes:",
+      "options": [
+        "Air quality only",
+        "Water quality only",
+        "Soil stability & groundwater",
+        "Noise levels only"
+      ],
+      "answer": "Soil stability & groundwater"
+    },
+    {
+      "question": "Airport EIA focuses on:",
+      "options": [
+        "Only air quality",
+        "Coastal & air quality impacts",
+        "Only noise",
+        "Only water quality"
+      ],
+      "answer": "Coastal & air quality impacts"
+    },
+    {
+      "question": "Dams need EIA because of:",
+      "options": [
+        "Displacement & habitat loss",
+        "Improved aesthetics",
+        "Increased fish population",
+        "More tourism"
+      ],
+      "answer": "Displacement & habitat loss"
+    },
+    {
+      "question": "Renewable projects need EIA for:",
+      "options": [
+        "Air pollution",
+        "Water pollution",
+        "Wildlife impacts",
+        "They don't need EIA"
+      ],
+      "answer": "Wildlife impacts"
+    },
+    {
+      "question": "Public participation increases:",
+      "options": [
+        "Transparency",
+        "Project cost",
+        "Project delay",
+        "Conflict"
+      ],
+      "answer": "Transparency"
+    },
+    {
+      "question": "A major limitation of checklist:",
+      "options": [
+        "Shows interrelationships",
+        "Too complex",
+        "No interrelationships shown",
+        "Is quantitative"
+      ],
+      "answer": "No interrelationships shown"
+    },
+    {
+      "question": "Matrix advantage:",
+      "options": [
+        "Shows interaction of activity vs impact",
+        "Is very simple",
+        "Does not show interactions",
+        "Is qualitative only"
+      ],
+      "answer": "Shows interaction of activity vs impact"
+    },
+    {
+      "question": "Modeling limitation:",
+      "options": [
+        "Is always accurate",
+        "Needs accurate baseline data",
+        "Is very simple",
+        "Is qualitative"
+      ],
+      "answer": "Needs accurate baseline data"
+    },
+    {
+      "question": "EIA in agriculture includes:",
+      "options": [
+        "Industrial emissions",
+        "Noise pollution",
+        "Soil & water impacts",
+        "Traffic congestion"
+      ],
+      "answer": "Soil & water impacts"
+    },
+    {
+      "question": "EIA in tourism checks:",
+      "options": [
+        "Biodiversity damage",
+        "Industrial pollution",
+        "Agricultural runoff",
+        "Urban sprawl"
+      ],
+      "answer": "Biodiversity damage"
+    },
+    {
+      "question": "Forestry EIA includes:",
+      "options": [
+        "Urban pollution",
+        "Illegal logging & erosion",
+        "Marine pollution",
+        "Air traffic"
+      ],
+      "answer": "Illegal logging & erosion"
+    },
+    {
+      "question": "Key principle of EIA:",
+      "options": [
+        "Secrecy",
+        "Exclusion",
+        "Participation",
+        "Speed"
+      ],
+      "answer": "Participation"
+    },
+    {
+      "question": "Screening looks at:",
+      "options": [
+        "Project benefits",
+        "Location sensitivity",
+        "Project cost",
+        "Project team"
+      ],
+      "answer": "Location sensitivity"
+    },
+    {
+      "question": "Impact can be:",
+      "options": [
+        "Direct or indirect",
+        "Only positive",
+        "Only negative",
+        "Only neutral"
+      ],
+      "answer": "Direct or indirect"
+    },
+    {
+      "question": "Final EIA decision options:",
+      "options": [
+        "Only approve",
+        "Only reject",
+        "Approve / modify / reject",
+        "Only modify"
+      ],
+      "answer": "Approve / modify / reject"
+    },
+    {
+      "question": "EPA 1986 was enacted after:",
+      "options": [
+        "Stockholm Conference",
+        "Bhopal Gas Tragedy",
+        "Rio Summit",
+        "World War II"
+      ],
+      "answer": "Bhopal Gas Tragedy"
+    },
+    {
+      "question": "EPA came into force on:",
+      "options": [
+        "19 Nov 1986",
+        "5 June 1972",
+        "26 Jan 1950",
+        "15 Aug 1947"
+      ],
+      "answer": "19 Nov 1986"
+    },
+    {
+      "question": "Passed under which article?",
+      "options": [
+        "Article 51A",
+        "Article 48A",
+        "Article 253",
+        "Article 21"
+      ],
+      "answer": "Article 253"
+    },
+    {
+      "question": "EPA includes:",
+      "options": [
+        "Only forest conservation",
+        "Prevention & control of pollution",
+        "Only wildlife protection",
+        "Only water pollution"
+      ],
+      "answer": "Prevention & control of pollution"
+    },
+    {
+      "question": "Pollution boards monitor:",
+      "options": [
+        "Air, water, soil standards",
+        "Only air quality",
+        "Only water quality",
+        "Only noise levels"
+      ],
+      "answer": "Air, water, soil standards"
+    },
+    {
+      "question": "SPCB stands for:",
+      "options": [
+        "State Pollution Control Bureau",
+        "Supreme Pollution Control Board",
+        "State Pollution Control Board",
+        "State Pollution Complaint Board"
+      ],
+      "answer": "State Pollution Control Board"
+    },
+    {
+      "question": "Industries must submit audit report by:",
+      "options": [
+        "31 March",
+        "30 September",
+        "31 December",
+        "1 April"
+      ],
+      "answer": "30 September"
+    },
+    {
+      "question": "Air Act was amended in:",
+      "options": [
+        "1987",
+        "1981",
+        "1991",
+        "2000"
+      ],
+      "answer": "1987"
+    },
+    {
+      "question": "Air Act added which new pollutant?",
+      "options": [
+        "CO₂",
+        "PM2.5",
+        "Noise pollution",
+        "SO₂"
+      ],
+      "answer": "Noise pollution"
+    },
+    {
+      "question": "No industry can operate without:",
+      "options": [
+        "Consent of SPCB",
+        "Permission from local police",
+        "A large profit margin",
+        "Imported machinery"
+      ],
+      "answer": "Consent of SPCB"
+    },
+    {
+      "question": "Water Act enacted in:",
+      "options": [
+        "1986",
+        "1974",
+        "1981",
+        "2002"
+      ],
+      "answer": "1974"
+    },
+    {
+      "question": "Water Act prohibits:",
+      "options": [
+        "Discharging pollutants into streams",
+        "Using water for irrigation",
+        "Building dams",
+        "Drinking water"
+      ],
+      "answer": "Discharging pollutants into streams"
+    },
+    {
+      "question": "SPCB can:",
+      "options": [
+        "Close industries crossing limits",
+        "Provide loans to industries",
+        "Ignore pollution complaints",
+        "Only advise industries"
+      ],
+      "answer": "Close industries crossing limits"
+    },
+    {
+      "question": "CPCB provides:",
+      "options": [
+        "Financial aid to states",
+        "Technical guidance to SPCB",
+        "Legal services",
+        "Raw materials to industries"
+      ],
+      "answer": "Technical guidance to SPCB"
+    },
+    {
+      "question": "ETP stands for:",
+      "options": [
+        "Environmental Treatment Plant",
+        "Energy Treatment Plant",
+        "Effluent Treatment Plant",
+        "Emergency Treatment Plan"
+      ],
+      "answer": "Effluent Treatment Plant"
+    },
+    {
+      "question": "EPA Chapter II refers to:",
+      "options": [
+        "Powers of Central Govt",
+        "Powers of State Govt",
+        "Powers of Pollution Boards",
+        "Penalties for offenses"
+      ],
+      "answer": "Powers of Central Govt"
+    },
+    {
+      "question": "EPA allows declaring:",
+      "options": [
+        "National holidays",
+        "Restricted industrial areas",
+        "New states",
+        "Public parks"
+      ],
+      "answer": "Restricted industrial areas"
+    },
+    {
+      "question": "Air Act objective:",
+      "options": [
+        "To promote air travel",
+        "To monitor weather",
+        "Prevent & control air pollution",
+        "To regulate oxygen levels"
+      ],
+      "answer": "Prevent & control air pollution"
+    },
+    {
+      "question": "Pollutants include:",
+      "options": [
+        "NOx, SO₂, CO, VOCs",
+        "Oxygen, Nitrogen, Argon",
+        "Water vapor, Helium",
+        "Clean air"
+      ],
+      "answer": "NOx, SO₂, CO, VOCs"
+    },
+    {
+      "question": "Water Act ensures:",
+      "options": [
+        "That water is not used",
+        "Wholesomeness of water",
+        "Water is privatized",
+        "Water is expensive"
+      ],
+      "answer": "Wholesomeness of water"
+    },
+    {
+      "question": "SPCB can take samples from:",
+      "options": [
+        "Any water body",
+        "Only rivers",
+        "Only lakes",
+        "Private swimming pools"
+      ],
+      "answer": "Any water body"
+    },
+    {
+      "question": "Pollution boards promote:",
+      "options": [
+        "More pollution",
+        "Closing all industries",
+        "Cleaner technologies",
+        "Using old technologies"
+      ],
+      "answer": "Cleaner technologies"
+    },
+    {
+      "question": "World Environment Day:",
+      "options": [
+        "22 April",
+        "5 June",
+        "21 March",
+        "16 September"
+      ],
+      "answer": "5 June"
+    },
+    {
+      "question": "Stockholm Conference held in:",
+      "options": [
+        "1972",
+        "1992",
+        "1986",
+        "2002"
+      ],
+      "answer": "1972"
+    },
+    {
+      "question": "EPA ensures:",
+      "options": [
+        "Economic development only",
+        "Industrial growth only",
+        "Improvement of environment quality",
+        "Only urban development"
+      ],
+      "answer": "Improvement of environment quality"
+    },
+    {
+      "question": "Forest Conservation Act enacted in:",
+      "options": [
+        "1980",
+        "1972",
+        "1988",
+        "1992"
+      ],
+      "answer": "1980"
+    },
+    {
+      "question": "Forests prevent:",
+      "options": [
+        "Rainfall",
+        "Sunlight",
+        "Soil erosion",
+        "Wind"
+      ],
+      "answer": "Soil erosion"
+    },
+    {
+      "question": "Objective of FCA:",
+      "options": [
+        "To clear forests for industry",
+        "Protect & conserve forests",
+        "To promote deforestation",
+        "To build roads through forests"
+      ],
+      "answer": "Protect & conserve forests"
+    },
+    {
+      "question": "Forest de-reservation requires:",
+      "options": [
+        "Central govt approval",
+        "State govt approval",
+        "Local panchayat approval",
+        "No approval"
+      ],
+      "answer": "Central govt approval"
+    },
+    {
+      "question": "Wildlife Protection Act enacted in:",
+      "options": [
+        "1980",
+        "1986",
+        "1971",
+        "1972"
+      ],
+      "answer": "1972"
+    },
+    {
+      "question": "Wildlife Act amended in:",
+      "options": [
+        "Multiple years (1982–2006)",
+        "Never amended",
+        "Only in 1991",
+        "Only in 2002"
+      ],
+      "answer": "Multiple years (1982–2006)"
+    },
+    {
+      "question": "Wildlife Act created:",
+      "options": [
+        "Cities and towns",
+        "Industrial zones",
+        "National parks & sanctuaries",
+        "Agricultural fields"
+      ],
+      "answer": "National parks & sanctuaries"
+    },
+    {
+      "question": "India has how many National Parks?",
+      "options": [
+        "104",
+        "50",
+        "200",
+        "75"
+      ],
+      "answer": "104"
+    },
+    {
+      "question": "India has sanctuaries:",
+      "options": [
+        "100",
+        "551",
+        "300",
+        "700"
+      ],
+      "answer": "551"
+    },
+    {
+      "question": "Wildlife Act establishes:",
+      "options": [
+        "Wildlife Advisory Board",
+        "Forestry Commission",
+        "Pollution Control Board",
+        "Animal Husbandry Department"
+      ],
+      "answer": "Wildlife Advisory Board"
+    },
+    {
+      "question": "Wildlife Act controls:",
+      "options": [
+        "Trade in wild animals",
+        "Domestic animal trade",
+        "Crop cultivation",
+        "Fishing in all waters"
+      ],
+      "answer": "Trade in wild animals"
+    },
+    {
+      "question": "Forests regulate:",
+      "options": [
+        "Hydrological cycle",
+        "Stock market",
+        "Traffic",
+        "Industrial production"
+      ],
+      "answer": "Hydrological cycle"
+    },
+    {
+      "question": "Forests reduce:",
+      "options": [
+        "Oxygen levels",
+        "Biodiversity",
+        "Global warming (CO₂ absorption)",
+        "Rainfall"
+      ],
+      "answer": "Global warming (CO₂ absorption)"
+    },
+    {
+      "question": "India has biosphere reserves:",
+      "options": [
+        "18",
+        "12",
+        "25",
+        "10"
+      ],
+      "answer": "18"
+    },
+    {
+      "question": "Forest protects:",
+      "options": [
+        "Pollution",
+        "Urbanization",
+        "Biodiversity",
+        "Desertification"
+      ],
+      "answer": "Biodiversity"
+    },
+    {
+      "question": "UNFCCC held in:",
+      "options": [
+        "Rio de Janeiro, 1992",
+        "Kyoto, 1997",
+        "Paris, 2015",
+        "Stockholm, 1972"
+      ],
+      "answer": "Rio de Janeiro, 1992"
+    },
+    {
+      "question": "COP stands for:",
+      "options": [
+        "Conference of Police",
+        "Conference of Parties",
+        "Committee of Parties",
+        "Convention of People"
+      ],
+      "answer": "Conference of Parties"
+    },
+    {
+      "question": "First COP held in:",
+      "options": [
+        "Paris, 1995",
+        "Kyoto, 1995",
+        "Berlin, 1995",
+        "Rio, 1995"
+      ],
+      "answer": "Berlin, 1995"
+    },
+    {
+      "question": "Kyoto Protocol adopted in:",
+      "options": [
+        "1992",
+        "1997",
+        "2005",
+        "2015"
+      ],
+      "answer": "1997"
+    },
+    {
+      "question": "Kyoto entered into force in:",
+      "options": [
+        "2005",
+        "1997",
+        "2000",
+        "2010"
+      ],
+      "answer": "2005"
+    },
+    {
+      "question": "Kyoto has how many commitment periods?",
+      "options": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "answer": "Two"
+    },
+    {
+      "question": "Doha Amendment extended Kyoto till:",
+      "options": [
+        "2015",
+        "2020",
+        "2025",
+        "2030"
+      ],
+      "answer": "2020"
+    },
+    {
+      "question": "Annex I countries are:",
+      "options": [
+        "Developed nations",
+        "Developing nations",
+        "Least developed countries",
+        "All countries"
+      ],
+      "answer": "Developed nations"
+    },
+    {
+      "question": "Kyoto legally binds:",
+      "options": [
+        "All countries",
+        "Developing countries",
+        "Annex I countries",
+        "No countries"
+      ],
+      "answer": "Annex I countries"
+    },
+    {
+      "question": "Principle used:",
+      "options": [
+        "Common but differentiated responsibilities",
+        "Polluter pays principle",
+        "Precautionary principle",
+        "Equal responsibilities"
+      ],
+      "answer": "Common but differentiated responsibilities"
+    },
+    {
+      "question": "Kyoto includes how many GHGs?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "5"
+      ],
+      "answer": "7"
+    },
+    {
+      "question": "Flexibility mechanisms include:",
+      "options": [
+        "Fines and penalties",
+        "Only carbon tax",
+        "IET, CDM, JI",
+        "Only regulations"
+      ],
+      "answer": "IET, CDM, JI"
+    },
+    {
+      "question": "CER refers to:",
+      "options": [
+        "Certified Emission Reduction",
+        "Carbon Emission Right",
+        "Certified Energy Resource",
+        "Carbon equivalent reduction"
+      ],
+      "answer": "Certified Emission Reduction"
+    },
+    {
+      "question": "One CER equals:",
+      "options": [
+        "1 ton of any GHG",
+        "1 ton CO₂",
+        "1 kg CO₂",
+        "10 tons CO₂"
+      ],
+      "answer": "1 ton CO₂"
+    },
+    {
+      "question": "IET is also called:",
+      "options": [
+        "Carbon tax",
+        "Carbon subsidy",
+        "Carbon trading",
+        "Carbon sequestration"
+      ],
+      "answer": "Carbon trading"
+    },
+    {
+      "question": "Paris Agreement adopted in:",
+      "options": [
+        "2015",
+        "2012",
+        "2018",
+        "2020"
+      ],
+      "answer": "2015"
+    },
+    {
+      "question": "Paris Agreement aims to limit warming to:",
+      "options": [
+        "<3°C",
+        "<2.5°C",
+        "<2°C (preferably 1.5°C)",
+        "<1°C"
+      ],
+      "answer": "<2°C (preferably 1.5°C)"
+    },
+    {
+      "question": "Paris opened for signature on:",
+      "options": [
+        "1 Jan 2016",
+        "22 April 2016 (Earth Day)",
+        "5 June 2016",
+        "31 Dec 2015"
+      ],
+      "answer": "22 April 2016 (Earth Day)"
+    },
+    {
+      "question": "Paris entered into force in:",
+      "options": [
+        "Nov 2016",
+        "Dec 2015",
+        "Jan 2017",
+        "April 2016"
+      ],
+      "answer": "Nov 2016"
+    }
+  ]
+}

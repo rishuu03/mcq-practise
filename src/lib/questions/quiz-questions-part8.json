@@ -1,0 +1,574 @@
+{
+  "questions": [
+    {
+      "question": "Steam is generated when water contacts:",
+      "options": [
+        "Cold rock",
+        "The surface",
+        "Magma",
+        "Air"
+      ],
+      "answer": "Magma"
+    },
+    {
+      "question": "Geothermal energy is:",
+      "options": [
+        "Renewable & constant",
+        "Non-renewable",
+        "Intermittent",
+        "Polluting"
+      ],
+      "answer": "Renewable & constant"
+    },
+    {
+      "question": "Geothermal power plants require:",
+      "options": [
+        "Any location",
+        "Geologically active areas",
+        "Coastal areas",
+        "Windy areas"
+      ],
+      "answer": "Geologically active areas"
+    },
+    {
+      "question": "Disadvantage:",
+      "options": [
+        "Low efficiency",
+        "Unreliable source",
+        "High drilling cost",
+        "Produces CO₂"
+      ],
+      "answer": "High drilling cost"
+    },
+    {
+      "question": "Geothermal may cause:",
+      "options": [
+        "Minor earthquakes",
+        "Major earthquakes",
+        "Volcanic eruptions",
+        "Tsunamis"
+      ],
+      "answer": "Minor earthquakes"
+    },
+    {
+      "question": "Energy conversion uses:",
+      "options": [
+        "Water wheels",
+        "Steam turbines",
+        "PV cells",
+        "Internal combustion engines"
+      ],
+      "answer": "Steam turbines"
+    },
+    {
+      "question": "After use, water is:",
+      "options": [
+        "Released to rivers",
+        "Stored in tanks",
+        "Re-injected underground",
+        "Evaporated"
+      ],
+      "answer": "Re-injected underground"
+    },
+    {
+      "question": "Biomass is derived from:",
+      "options": [
+        "Fossil fuels",
+        "Rocks and minerals",
+        "Plants & animals",
+        "Synthetic materials"
+      ],
+      "answer": "Plants & animals"
+    },
+    {
+      "question": "Biomass energy is:",
+      "options": [
+        "Indirect solar energy",
+        "Geothermal energy",
+        "Nuclear energy",
+        "A primary energy source"
+      ],
+      "answer": "Indirect solar energy"
+    },
+    {
+      "question": "Biogas contains ___ methane:",
+      "options": [
+        "25%",
+        "65%",
+        "95%",
+        "10%"
+      ],
+      "answer": "65%"
+    },
+    {
+      "question": "Pyrolysis occurs:",
+      "options": [
+        "Without oxygen",
+        "With excess oxygen",
+        "In water",
+        "At low temperatures"
+      ],
+      "answer": "Without oxygen"
+    },
+    {
+      "question": "Fermentation produces:",
+      "options": [
+        "Methane",
+        "Biodiesel",
+        "Ethanol",
+        "Charcoal"
+      ],
+      "answer": "Ethanol"
+    },
+    {
+      "question": "Bioethanol blends E10 contains:",
+      "options": [
+        "5% ethanol",
+        "10% ethanol",
+        "15% ethanol",
+        "20% ethanol"
+      ],
+      "answer": "10% ethanol"
+    },
+    {
+      "question": "Main crops for bioethanol:",
+      "options": [
+        "Sugarcane & corn",
+        "Wheat & rice",
+        "Jatropha & pongamia",
+        "Soybean & palm oil"
+      ],
+      "answer": "Sugarcane & corn"
+    },
+    {
+      "question": "Biodiesel is made from:",
+      "options": [
+        "Natural gas",
+        "Sugars",
+        "Vegetable oils",
+        "Wood"
+      ],
+      "answer": "Vegetable oils"
+    },
+    {
+      "question": "Indian biodiesel plant uses:",
+      "options": [
+        "Corn",
+        "Jatropha",
+        "Sugarcane",
+        "Soybean"
+      ],
+      "answer": "Jatropha"
+    },
+    {
+      "question": "Biogas plant works:",
+      "options": [
+        "Anaerobically",
+        "Aerobically",
+        "With sunlight",
+        "At high pressure"
+      ],
+      "answer": "Anaerobically"
+    },
+    {
+      "question": "Biogas residue is used as:",
+      "options": [
+        "Fuel",
+        "Building material",
+        "Fertilizer",
+        "Landfill"
+      ],
+      "answer": "Fertilizer"
+    },
+    {
+      "question": "Biomass reduces:",
+      "options": [
+        "Greenhouse gases",
+        "Energy consumption",
+        "Biodiversity",
+        "Food supply"
+      ],
+      "answer": "Greenhouse gases"
+    },
+    {
+      "question": "Biomass is renewable because:",
+      "options": [
+        "It is unlimited",
+        "Waste is continuously produced",
+        "It can be stored forever",
+        "It is energy dense"
+      ],
+      "answer": "Waste is continuously produced"
+    },
+    {
+      "question": "Pyrolysis produces mainly:",
+      "options": [
+        "Charcoal",
+        "Ethanol",
+        "Methane",
+        "Biodiesel"
+      ],
+      "answer": "Charcoal"
+    },
+    {
+      "question": "Biogas mainly used for:",
+      "options": [
+        "Transportation fuel",
+        "Industrial processes",
+        "Heating & electricity",
+        "Making plastics"
+      ],
+      "answer": "Heating & electricity"
+    },
+    {
+      "question": "Biomass is carbon-neutral because:",
+      "options": [
+        "It produces no CO₂",
+        "CO₂ absorbed = CO₂ released",
+        "It absorbs more CO₂ than it releases",
+        "It has no carbon"
+      ],
+      "answer": "CO₂ absorbed = CO₂ released"
+    },
+    {
+      "question": "Biodiesel chemical composition:",
+      "options": [
+        "Fatty acid esters",
+        "Simple sugars",
+        "Long-chain hydrocarbons",
+        "Alcohols"
+      ],
+      "answer": "Fatty acid esters"
+    },
+    {
+      "question": "Biofuels reduce dependence on:",
+      "options": [
+        "Renewable energy",
+        "Solar power",
+        "Fossil fuels",
+        "Nuclear power"
+      ],
+      "answer": "Fossil fuels"
+    },
+    {
+      "question": "Disadvantage of biomass:",
+      "options": [
+        "Deforestation risk",
+        "Zero emissions",
+        "High efficiency",
+        "Low cost"
+      ],
+      "answer": "Deforestation risk"
+    },
+    {
+      "question": "Fermentation uses:",
+      "options": [
+        "Bacteria only",
+        "Yeast & bacteria",
+        "Sunlight",
+        "High heat"
+      ],
+      "answer": "Yeast & bacteria"
+    },
+    {
+      "question": "Hydrogen is a/an:",
+      "options": [
+        "Energy source",
+        "Energy carrier",
+        "Element only",
+        "Fuel"
+      ],
+      "answer": "Energy carrier"
+    },
+    {
+      "question": "Major hydrogen production method:",
+      "options": [
+        "Steam reforming (95%)",
+        "Electrolysis (5%)",
+        "Biological production",
+        "Photolysis"
+      ],
+      "answer": "Steam reforming (95%)"
+    },
+    {
+      "question": "Electrolysis splits water into:",
+      "options": [
+        "H₂O₂ + H₂",
+        "H⁺ + OH⁻",
+        "H₂ + O₂",
+        "Steam"
+      ],
+      "answer": "H₂ + O₂"
+    },
+    {
+      "question": "Fuel cell anode reaction produces:",
+      "options": [
+        "H⁺ & e⁻",
+        "O₂ & H₂O",
+        "CO₂",
+        "H₂O only"
+      ],
+      "answer": "H⁺ & e⁻"
+    },
+    {
+      "question": "Fuel cells emit:",
+      "options": [
+        "CO₂",
+        "Water vapor",
+        "NOx",
+        "SO₂"
+      ],
+      "answer": "Water vapor"
+    },
+    {
+      "question": "Hydrogen fuel cell converts:",
+      "options": [
+        "Chemical → electrical energy",
+        "Electrical → chemical energy",
+        "Mechanical → electrical energy",
+        "Heat → electrical energy"
+      ],
+      "answer": "Chemical → electrical energy"
+    },
+    {
+      "question": "Solar hydrogen cycle uses:",
+      "options": [
+        "Fossil fuels",
+        "Wind power",
+        "Solar-powered electrolyzer",
+        "Geothermal heat"
+      ],
+      "answer": "Solar-powered electrolyzer"
+    },
+    {
+      "question": "Hydrogen storage difficulty due to:",
+      "options": [
+        "High density",
+        "Low density",
+        "High weight",
+        "Corrosive nature"
+      ],
+      "answer": "Low density"
+    },
+    {
+      "question": "Biological hydrogen uses:",
+      "options": [
+        "Microbes",
+        "Plants",
+        "Animals",
+        "Fungi"
+      ],
+      "answer": "Microbes"
+    },
+    {
+      "question": "Hydrogen provides:",
+      "options": [
+        "Lowest energy per gram",
+        "Moderate energy per gram",
+        "Highest energy per gram",
+        "No energy"
+      ],
+      "answer": "Highest energy per gram"
+    },
+    {
+      "question": "Disadvantage of hydrogen:",
+      "options": [
+        "Expensive fuel cells",
+        "Low efficiency",
+        "Polluting emissions",
+        "Abundant in free form"
+      ],
+      "answer": "Expensive fuel cells"
+    },
+    {
+      "question": "Hydrogen is produced from:",
+      "options": [
+        "Air only",
+        "Water, biomass, fossil fuels",
+        "Sunlight only",
+        "Soil"
+      ],
+      "answer": "Water, biomass, fossil fuels"
+    },
+    {
+      "question": "Thermochemical splitting requires:",
+      "options": [
+        "Low temperatures",
+        "Ambient temperature",
+        "500–2000°C",
+        "Freezing temperatures"
+      ],
+      "answer": "500–2000°C"
+    },
+    {
+      "question": "Hydrogen economy aims to replace:",
+      "options": [
+        "Natural gas & gasoline",
+        "Renewable energy",
+        "Electricity",
+        "Coal"
+      ],
+      "answer": "Natural gas & gasoline"
+    },
+    {
+      "question": "Fuel cells are ___ times more efficient than engines:",
+      "options": [
+        "Less",
+        "2–3 times",
+        "10 times",
+        "Same"
+      ],
+      "answer": "2–3 times"
+    },
+    {
+      "question": "EVs require:",
+      "options": [
+        "Battery, controller, motor",
+        "Engine, fuel tank, exhaust",
+        "Spark plugs, pistons",
+        "Carburetor, gearbox"
+      ],
+      "answer": "Battery, controller, motor"
+    },
+    {
+      "question": "BEV stands for:",
+      "options": [
+        "Bio-electric vehicle",
+        "Basic electric vehicle",
+        "Battery electric vehicle",
+        "Best electric vehicle"
+      ],
+      "answer": "Battery electric vehicle"
+    },
+    {
+      "question": "HEVs cannot be charged via:",
+      "options": [
+        "Power grid",
+        "Regenerative braking",
+        "Internal engine",
+        "Solar panels"
+      ],
+      "answer": "Power grid"
+    },
+    {
+      "question": "FCEVs run on:",
+      "options": [
+        "Gasoline",
+        "Hydrogen fuel cells",
+        "Diesel",
+        "CNG"
+      ],
+      "answer": "Hydrogen fuel cells"
+    },
+    {
+      "question": "EVs reduce:",
+      "options": [
+        "Tailpipe emissions",
+        "Electricity consumption",
+        "Manufacturing cost",
+        "Vehicle weight"
+      ],
+      "answer": "Tailpipe emissions"
+    },
+    {
+      "question": "EVs need fewer:",
+      "options": [
+        "Electronic components",
+        "Moving parts",
+        "Batteries",
+        "Software updates"
+      ],
+      "answer": "Moving parts"
+    },
+    {
+      "question": "EV range problem due to:",
+      "options": [
+        "Small motors",
+        "Heavy weight",
+        "Limited battery capacity",
+        "Aerodynamic design"
+      ],
+      "answer": "Limited battery capacity"
+    },
+    {
+      "question": "EV batteries replaced every:",
+      "options": [
+        "3–10 years",
+        "1-2 years",
+        "15-20 years",
+        "Never"
+      ],
+      "answer": "3–10 years"
+    },
+    {
+      "question": "CNG mainly contains:",
+      "options": [
+        "Propane",
+        "Methane",
+        "Butane",
+        "Ethane"
+      ],
+      "answer": "Methane"
+    },
+    {
+      "question": "CNG is:",
+      "options": [
+        "Cheaper than petrol",
+        "More expensive than petrol",
+        "Same price as petrol",
+        "Not sold as fuel"
+      ],
+      "answer": "Cheaper than petrol"
+    },
+    {
+      "question": "CNG reduces harmful emissions by up to:",
+      "options": [
+        "10%",
+        "50%",
+        "95%",
+        "25%"
+      ],
+      "answer": "95%"
+    },
+    {
+      "question": "CNG tanks are:",
+      "options": [
+        "Light & small",
+        "Heavy & space-consuming",
+        "Same as petrol tanks",
+        "Not required"
+      ],
+      "answer": "Heavy & space-consuming"
+    },
+    {
+      "question": "CNG is NOT same as:",
+      "options": [
+        "LPG",
+        "Natural Gas",
+        "Methane",
+        "A fossil fuel"
+      ],
+      "answer": "LPG"
+    },
+    {
+      "question": "CNG engines require:",
+      "options": [
+        "More maintenance",
+        "Less maintenance",
+        "Same maintenance",
+        "No maintenance"
+      ],
+      "answer": "Less maintenance"
+    },
+    {
+      "question": "CNG leakage risk is due to:",
+      "options": [
+        "Methane is a GHG",
+        "It is explosive",
+        "It is toxic",
+        "It is liquid"
+      ],
+      "answer": "Methane is a GHG"
+    }
+  ]
+}

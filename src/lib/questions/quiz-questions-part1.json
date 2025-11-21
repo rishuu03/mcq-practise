@@ -1,0 +1,1004 @@
+{
+  "questions": [
+    {
+      "question": "Environmental Science is the study of:",
+      "options": [
+        "Human anatomy and physiology",
+        "The interaction of celestial bodies",
+        "Interaction of humans with environment",
+        "The history of ancient civilizations"
+      ],
+      "answer": "Interaction of humans with environment"
+    },
+    {
+      "question": "Environmental Studies includes:",
+      "options": [
+        "Social, political, economic aspects",
+        "Only biological aspects",
+        "Only chemical aspects",
+        "Only geological aspects"
+      ],
+      "answer": "Social, political, economic aspects"
+    },
+    {
+      "question": "Environmental Engineering deals with:",
+      "options": [
+        "Building construction",
+        "Pollution control & waste treatment",
+        "Software development",
+        "Financial modeling"
+      ],
+      "answer": "Pollution control & waste treatment"
+    },
+    {
+      "question": "Environment consists of:",
+      "options": [
+        "Only biotic components",
+        "Only abiotic components",
+        "Biotic + Abiotic components",
+        "Only man-made components"
+      ],
+      "answer": "Biotic + Abiotic components"
+    },
+    {
+      "question": "Scope of Environmental Science includes:",
+      "options": [
+        "Ecology, hydrology, pollution, population",
+        "Astrology and numerology",
+        "Literary criticism",
+        "Quantum physics"
+      ],
+      "answer": "Ecology, hydrology, pollution, population"
+    },
+    {
+      "question": "Importance of environmental studies is:",
+      "options": [
+        "Economic growth at all costs",
+        "Technological advancement only",
+        "Sustainable development",
+        "Political dominance"
+      ],
+      "answer": "Sustainable development"
+    },
+    {
+      "question": "Multidisciplinary nature includes:",
+      "options": [
+        "Only biology",
+        "Biology, chemistry, physics, sociology",
+        "Only social sciences",
+        "Only physical sciences"
+      ],
+      "answer": "Biology, chemistry, physics, sociology"
+    },
+    {
+      "question": "Ecology deals with:",
+      "options": [
+        "Interaction of organisms with environment",
+        "The study of human history",
+        "The study of stars and planets",
+        "The study of chemical reactions"
+      ],
+      "answer": "Interaction of organisms with environment"
+    },
+    {
+      "question": "Environment provides:",
+      "options": [
+        "Only resources to exploit",
+        "Only aesthetic beauty",
+        "Life-support services",
+        "A place for waste disposal"
+      ],
+      "answer": "Life-support services"
+    },
+    {
+      "question": "\"Holistic science\" refers to:",
+      "options": [
+        "Environmental studies",
+        "Particle physics",
+        "Mathematics",
+        "Computer science"
+      ],
+      "answer": "Environmental studies"
+    },
+    {
+      "question": "Which is NOT a discipline under ES?",
+      "options": [
+        "Ecology",
+        "Hydrology",
+        "Astrology",
+        "Geology"
+      ],
+      "answer": "Astrology"
+    },
+    {
+      "question": "Environmental problems are mainly due to:",
+      "options": [
+        "Natural disasters only",
+        "Human activities",
+        "Animal activities",
+        "Solar flares"
+      ],
+      "answer": "Human activities"
+    },
+    {
+      "question": "Sustainable development must meet:",
+      "options": [
+        "Present needs without harming future",
+        "Future needs at the cost of the present",
+        "Only the needs of developed countries",
+        "Only the needs of developing countries"
+      ],
+      "answer": "Present needs without harming future"
+    },
+    {
+      "question": "Carrying capacity refers to:",
+      "options": [
+        "The weight a person can carry",
+        "The volume of a container",
+        "Maximum population supportable",
+        "The speed of a vehicle"
+      ],
+      "answer": "Maximum population supportable"
+    },
+    {
+      "question": "Rapid industrialization causes:",
+      "options": [
+        "Pollution increase",
+        "A decrease in population",
+        "An increase in forest cover",
+        "A decrease in resource consumption"
+      ],
+      "answer": "Pollution increase"
+    },
+    {
+      "question": "Which is an abiotic factor?",
+      "options": [
+        "Plants",
+        "Animals",
+        "Temperature",
+        "Fungi"
+      ],
+      "answer": "Temperature"
+    },
+    {
+      "question": "Biotic component example:",
+      "options": [
+        "Sunlight",
+        "Animals",
+        "Water",
+        "Soil"
+      ],
+      "answer": "Animals"
+    },
+    {
+      "question": "Environmental awareness improves:",
+      "options": [
+        "Public participation",
+        "Corporate profits",
+        "Political power",
+        "Individual wealth"
+      ],
+      "answer": "Public participation"
+    },
+    {
+      "question": "Human population growth affects:",
+      "options": [
+        "Only the economy",
+        "Only social structures",
+        "Resource demand",
+        "Only the political landscape"
+      ],
+      "answer": "Resource demand"
+    },
+    {
+      "question": "Environmental education is important because:",
+      "options": [
+        "It teaches sustainable practices",
+        "It is a mandatory subject",
+        "It helps in getting a job",
+        "It increases general knowledge"
+      ],
+      "answer": "It teaches sustainable practices"
+    },
+    {
+      "question": "Environmental degradation means:",
+      "options": [
+        "Improvement of environment",
+        "Maintaining the environment",
+        "Deterioration of environment quality",
+        "Studying the environment"
+      ],
+      "answer": "Deterioration of environment quality"
+    },
+    {
+      "question": "Interdisciplinary approach involves:",
+      "options": [
+        "Only one science",
+        "Multiple sciences working together",
+        "Ignoring science",
+        "Relying on arts only"
+      ],
+      "answer": "Multiple sciences working together"
+    },
+    {
+      "question": "Environmental policy aims to:",
+      "options": [
+        "Protect natural resources",
+        "Promote industrialization",
+        "Increase population growth",
+        "Exploit natural resources"
+      ],
+      "answer": "Protect natural resources"
+    },
+    {
+      "question": "Environmental ethics deals with:",
+      "options": [
+        "Human to human relationship",
+        "Economic policies",
+        "Human responsibility toward nature",
+        "Political ideologies"
+      ],
+      "answer": "Human responsibility toward nature"
+    },
+    {
+      "question": "Major global issue today:",
+      "options": [
+        "Climate change",
+        "Local politics",
+        "Economic recession in one country",
+        "Regional conflicts"
+      ],
+      "answer": "Climate change"
+    },
+    {
+      "question": "Lithosphere includes:",
+      "options": [
+        "Atmosphere and water",
+        "Soil & rocks",
+        "All living organisms",
+        "Only water bodies"
+      ],
+      "answer": "Soil & rocks"
+    },
+    {
+      "question": "Hydrosphere includes:",
+      "options": [
+        "All water forms",
+        "Only oceans",
+        "Only rivers",
+        "Only groundwater"
+      ],
+      "answer": "All water forms"
+    },
+    {
+      "question": "Atmosphere contains ___% nitrogen:",
+      "options": [
+        "21%",
+        "0.04%",
+        "78%",
+        "1%"
+      ],
+      "answer": "78%"
+    },
+    {
+      "question": "Oxygen content in atmosphere:",
+      "options": [
+        "78%",
+        "21%",
+        "1%",
+        "0.03%"
+      ],
+      "answer": "21%"
+    },
+    {
+      "question": "Biosphere includes:",
+      "options": [
+        "All living organisms",
+        "Only plants",
+        "Only animals",
+        "Only humans"
+      ],
+      "answer": "All living organisms"
+    },
+    {
+      "question": "Troposphere contains:",
+      "options": [
+        "Ozone layer",
+        "Satellites",
+        "Weather phenomena",
+        "Aurora borealis"
+      ],
+      "answer": "Weather phenomena"
+    },
+    {
+      "question": "Ozone layer present in:",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "answer": "Stratosphere"
+    },
+    {
+      "question": "Freshwater availability on Earth:",
+      "options": [
+        "~1% usable",
+        "~10% usable",
+        "~50% usable",
+        "~97% usable"
+      ],
+      "answer": "~1% usable"
+    },
+    {
+      "question": "Hydrological cycle involves:",
+      "options": [
+        "Only evaporation",
+        "Only precipitation",
+        "Evaporation → condensation → precipitation",
+        "Only condensation"
+      ],
+      "answer": "Evaporation → condensation → precipitation"
+    },
+    {
+      "question": "Igneous rocks form from:",
+      "options": [
+        "Sediment compression",
+        "Solidification of magma",
+        "Metamorphism",
+        "Weathering"
+      ],
+      "answer": "Solidification of magma"
+    },
+    {
+      "question": "Soil is made of:",
+      "options": [
+        "Minerals, water, air, organic matter",
+        "Only minerals",
+        "Only organic matter",
+        "Only rocks"
+      ],
+      "answer": "Minerals, water, air, organic matter"
+    },
+    {
+      "question": "Earth's core is mainly:",
+      "options": [
+        "Rock",
+        "Water",
+        "Metallic iron-nickel",
+        "Gas"
+      ],
+      "answer": "Metallic iron-nickel"
+    },
+    {
+      "question": "Atmosphere protects from:",
+      "options": [
+        "Visible light",
+        "UV radiation",
+        "Infrared radiation",
+        "Gravity"
+      ],
+      "answer": "UV radiation"
+    },
+    {
+      "question": "Plate tectonics causes:",
+      "options": [
+        "Mountains & earthquakes",
+        "Weather patterns",
+        "Ocean currents",
+        "Magnetic fields"
+      ],
+      "answer": "Mountains & earthquakes"
+    },
+    {
+      "question": "Ecosphere includes:",
+      "options": [
+        "Only plants",
+        "Only animals",
+        "All life + habitat",
+        "Only microorganisms"
+      ],
+      "answer": "All life + habitat"
+    },
+    {
+      "question": "Ocean covers:",
+      "options": [
+        "50% of Earth",
+        "71% of Earth",
+        "90% of Earth",
+        "30% of Earth"
+      ],
+      "answer": "71% of Earth"
+    },
+    {
+      "question": "Groundwater stored in:",
+      "options": [
+        "Aquifers",
+        "Rivers",
+        "Lakes",
+        "Oceans"
+      ],
+      "answer": "Aquifers"
+    },
+    {
+      "question": "Stratosphere temperature trend:",
+      "options": [
+        "Decreases with height",
+        "Remains constant",
+        "Increases with height",
+        "Fluctuates randomly"
+      ],
+      "answer": "Increases with height"
+    },
+    {
+      "question": "Which sphere contains ozone?",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Hydrosphere",
+        "Lithosphere"
+      ],
+      "answer": "Stratosphere"
+    },
+    {
+      "question": "Weather occurs in:",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "answer": "Troposphere"
+    },
+    {
+      "question": "An ecosystem includes:",
+      "options": [
+        "Only living things",
+        "Only non-living things",
+        "Biotic + Abiotic components",
+        "Only the physical environment"
+      ],
+      "answer": "Biotic + Abiotic components"
+    },
+    {
+      "question": "Biotic components include:",
+      "options": [
+        "Producers, consumers, decomposers",
+        "Sunlight, water, soil",
+        "Temperature, pH, humidity",
+        "Rocks, minerals, air"
+      ],
+      "answer": "Producers, consumers, decomposers"
+    },
+    {
+      "question": "Abiotic factors include:",
+      "options": [
+        "Plants, animals, fungi",
+        "Light, temperature, pH",
+        "Producers, consumers",
+        "Bacteria, viruses"
+      ],
+      "answer": "Light, temperature, pH"
+    },
+    {
+      "question": "Producers are also called:",
+      "options": [
+        "Heterotrophs",
+        "Consumers",
+        "Autotrophs",
+        "Decomposers"
+      ],
+      "answer": "Autotrophs"
+    },
+    {
+      "question": "Consumers depend on:",
+      "options": [
+        "Plants for food",
+        "Sunlight for food",
+        "Soil for food",
+        "Water for food"
+      ],
+      "answer": "Plants for food"
+    },
+    {
+      "question": "Decomposers include:",
+      "options": [
+        "Plants & animals",
+        "Bacteria & fungi",
+        "Sunlight & water",
+        "Herbivores & carnivores"
+      ],
+      "answer": "Bacteria & fungi"
+    },
+    {
+      "question": "Ecosystem is the basic unit of:",
+      "options": [
+        "Biology",
+        "Chemistry",
+        "Ecology",
+        "Physics"
+      ],
+      "answer": "Ecology"
+    },
+    {
+      "question": "Terrestrial ecosystem example:",
+      "options": [
+        "Forest",
+        "Pond",
+        "Ocean",
+        "River"
+      ],
+      "answer": "Forest"
+    },
+    {
+      "question": "Aquatic ecosystem example:",
+      "options": [
+        "Desert",
+        "Grassland",
+        "Pond",
+        "Mountain"
+      ],
+      "answer": "Pond"
+    },
+    {
+      "question": "Freshwater ecosystems include:",
+      "options": [
+        "Oceans, seas",
+        "Rivers, lakes",
+        "Deserts, forests",
+        "Tundra, grassland"
+      ],
+      "answer": "Rivers, lakes"
+    },
+    {
+      "question": "Marine ecosystems include:",
+      "options": [
+        "Oceans",
+        "Lakes",
+        "Rivers",
+        "Ponds"
+      ],
+      "answer": "Oceans"
+    },
+    {
+      "question": "Grassland dominated by:",
+      "options": [
+        "Trees",
+        "Shrubs",
+        "Grasses & herbs",
+        "Mosses"
+      ],
+      "answer": "Grasses & herbs"
+    },
+    {
+      "question": "Desert ecosystem receives:",
+      "options": [
+        "Very low rainfall",
+        "Very high rainfall",
+        "Moderate rainfall",
+        "No sunlight"
+      ],
+      "answer": "Very low rainfall"
+    },
+    {
+      "question": "Tundra ecosystem lacks:",
+      "options": [
+        "Grasses",
+        "Mosses",
+        "Trees",
+        "Lichens"
+      ],
+      "answer": "Trees"
+    },
+    {
+      "question": "Ecosystem structure means:",
+      "options": [
+        "Arrangement & number of species",
+        "Energy flow",
+        "Nutrient cycling",
+        "The climate of the area"
+      ],
+      "answer": "Arrangement & number of species"
+    },
+    {
+      "question": "Ecosystem function includes:",
+      "options": [
+        "Species composition",
+        "Energy flow & nutrient cycling",
+        "The number of organisms",
+        "The types of rocks"
+      ],
+      "answer": "Energy flow & nutrient cycling"
+    },
+    {
+      "question": "Forest is a major:",
+      "options": [
+        "Water source",
+        "Oxygen source",
+        "Carbon sink",
+        "Nitrogen fixer"
+      ],
+      "answer": "Carbon sink"
+    },
+    {
+      "question": "Ecosystem size can be:",
+      "options": [
+        "Very small or very large",
+        "Only very large",
+        "Only very small",
+        "A fixed size"
+      ],
+      "answer": "Very small or very large"
+    },
+    {
+      "question": "Pond ecosystem includes:",
+      "options": [
+        "Only fish",
+        "Water, algae, fish",
+        "Only water",
+        "Only algae"
+      ],
+      "answer": "Water, algae, fish"
+    },
+    {
+      "question": "Marine ecosystem has:",
+      "options": [
+        "High biodiversity",
+        "Low biodiversity",
+        "No biodiversity",
+        "Only plant life"
+      ],
+      "answer": "High biodiversity"
+    },
+    {
+      "question": "Community means:",
+      "options": [
+        "A single organism",
+        "A population of one species",
+        "Group of interacting species",
+        "The physical environment"
+      ],
+      "answer": "Group of interacting species"
+    },
+    {
+      "question": "Habitat means:",
+      "options": [
+        "The role of an organism",
+        "Natural home of organism",
+        "The food it eats",
+        "The climate of a region"
+      ],
+      "answer": "Natural home of organism"
+    },
+    {
+      "question": "Niche means:",
+      "options": [
+        "Role of organism in ecosystem",
+        "The place where an organism lives",
+        "A group of organisms",
+        "The size of a population"
+      ],
+      "answer": "Role of organism in ecosystem"
+    },
+    {
+      "question": "Ecosystem stability maintained by:",
+      "options": [
+        "A single dominant species",
+        "Lack of predators",
+        "Biodiversity",
+        "Human intervention"
+      ],
+      "answer": "Biodiversity"
+    },
+    {
+      "question": "Biosphere =",
+      "options": [
+        "All ecosystems combined",
+        "A single ecosystem",
+        "A part of an ecosystem",
+        "The non-living parts of Earth"
+      ],
+      "answer": "All ecosystems combined"
+    },
+    {
+      "question": "Wetlands are:",
+      "options": [
+        "Dry lands",
+        "Water-saturated lands",
+        "Mountain tops",
+        "Deserts"
+      ],
+      "answer": "Water-saturated lands"
+    },
+    {
+      "question": "Food chain starts with:",
+      "options": [
+        "Consumers",
+        "Decomposers",
+        "Producers",
+        "Sun"
+      ],
+      "answer": "Producers"
+    },
+    {
+      "question": "Which is abiotic?",
+      "options": [
+        "Soil",
+        "Plants",
+        "Animals",
+        "Fungi"
+      ],
+      "answer": "Soil"
+    },
+    {
+      "question": "Consumers classified into:",
+      "options": [
+        "Herbivores and Carnivores",
+        "Autotrophs and Heterotrophs",
+        "Primary, secondary, tertiary",
+        "Producers and Decomposers"
+      ],
+      "answer": "Primary, secondary, tertiary"
+    },
+    {
+      "question": "Highest energy found at:",
+      "options": [
+        "Producers",
+        "Primary consumers",
+        "Secondary consumers",
+        "Tertiary consumers"
+      ],
+      "answer": "Producers"
+    },
+    {
+      "question": "Energy flow in ecosystem is:",
+      "options": [
+        "Unidirectional",
+        "Bidirectional",
+        "Multidirectional",
+        "Cyclic"
+      ],
+      "answer": "Unidirectional"
+    },
+    {
+      "question": "Energy cannot be:",
+      "options": [
+        "Created",
+        "Transferred",
+        "Recycled",
+        "Transformed"
+      ],
+      "answer": "Recycled"
+    },
+    {
+      "question": "Energy source for ecosystem:",
+      "options": [
+        "Sunlight",
+        "Moonlight",
+        "Geothermal heat",
+        "Chemical bonds"
+      ],
+      "answer": "Sunlight"
+    },
+    {
+      "question": "10% law given by:",
+      "options": [
+        "Tansley",
+        "Lindeman",
+        "Odum",
+        "Haeckel"
+      ],
+      "answer": "Lindeman"
+    },
+    {
+      "question": "10% law states:",
+      "options": [
+        "10% of sunlight is used",
+        "10% of energy is lost",
+        "Only 10% energy transferred up",
+        "10% of biomass is transferred"
+      ],
+      "answer": "Only 10% energy transferred up"
+    },
+    {
+      "question": "Food chain begins with:",
+      "options": [
+        "Producers",
+        "Consumers",
+        "Decomposers",
+        "Sun"
+      ],
+      "answer": "Producers"
+    },
+    {
+      "question": "Grazing food chain starts with:",
+      "options": [
+        "Dead organic matter",
+        "Fungi",
+        "Green plants",
+        "Carnivores"
+      ],
+      "answer": "Green plants"
+    },
+    {
+      "question": "Detritus food chain starts with:",
+      "options": [
+        "Green plants",
+        "Dead organic matter",
+        "Herbivores",
+        "Sunlight"
+      ],
+      "answer": "Dead organic matter"
+    },
+    {
+      "question": "GPP stands for:",
+      "options": [
+        "Gross Primary Productivity",
+        "General Primary Production",
+        "Gross Photosynthetic Product",
+        "Global Primary Productivity"
+      ],
+      "answer": "Gross Primary Productivity"
+    },
+    {
+      "question": "NPP =",
+      "options": [
+        "GPP + Respiration",
+        "GPP * Respiration",
+        "GPP – Respiration",
+        "GPP / Respiration"
+      ],
+      "answer": "GPP – Respiration"
+    },
+    {
+      "question": "Production efficiency highest in:",
+      "options": [
+        "Plants",
+        "Microorganisms",
+        "Herbivores",
+        "Carnivores"
+      ],
+      "answer": "Microorganisms"
+    },
+    {
+      "question": "Energy flow represented by:",
+      "options": [
+        "Food chain",
+        "Ecological pyramid",
+        "Food web",
+        "Nutrient cycle"
+      ],
+      "answer": "Food web"
+    },
+    {
+      "question": "Pyramid of energy is always:",
+      "options": [
+        "Upright",
+        "Inverted",
+        "Spindle-shaped",
+        "Can be any shape"
+      ],
+      "answer": "Upright"
+    },
+    {
+      "question": "Trophic level with least energy:",
+      "options": [
+        "Producers",
+        "Primary consumers",
+        "Top carnivores",
+        "Decomposers"
+      ],
+      "answer": "Top carnivores"
+    },
+    {
+      "question": "Omnivores feed on:",
+      "options": [
+        "Plants & animals",
+        "Only plants",
+        "Only animals",
+        "Only dead matter"
+      ],
+      "answer": "Plants & animals"
+    },
+    {
+      "question": "Succession occurs in:",
+      "options": [
+        "Random order",
+        "Predictable sequence",
+        "Reverse order",
+        "Chaotic manner"
+      ],
+      "answer": "Predictable sequence"
+    },
+    {
+      "question": "Primary succession occurs on:",
+      "options": [
+        "Bare rock",
+        "Existing soil",
+        "Disturbed land",
+        "Old forest"
+      ],
+      "answer": "Bare rock"
+    },
+    {
+      "question": "Secondary succession occurs on:",
+      "options": [
+        "New volcanic island",
+        "Bare rock",
+        "Soil after disturbance",
+        "Glacial moraines"
+      ],
+      "answer": "Soil after disturbance"
+    },
+    {
+      "question": "Pioneer species are:",
+      "options": [
+        "First colonizers",
+        "Last species",
+        "Dominant species",
+        "Climax species"
+      ],
+      "answer": "First colonizers"
+    },
+    {
+      "question": "Climax community is:",
+      "options": [
+        "Unstable and changing",
+        "First stage of succession",
+        "Stable & self-sustaining",
+        "Dominated by pioneer species"
+      ],
+      "answer": "Stable & self-sustaining"
+    },
+    {
+      "question": "Examples of primary succession:",
+      "options": [
+        "Old field to forest",
+        "Volcanic lava → forest",
+        "Forest fire regrowth",
+        "Abandoned cropland"
+      ],
+      "answer": "Volcanic lava → forest"
+    },
+    {
+      "question": "Secondary succession example:",
+      "options": [
+        "Forest regrowth after fire",
+        "Bare rock colonization",
+        "Sand dune formation",
+        "Lava flow colonization"
+      ],
+      "answer": "Forest regrowth after fire"
+    },
+    {
+      "question": "Nudation refers to:",
+      "options": [
+        "Species invasion",
+        "Community stabilization",
+        "Creation of bare area",
+        "Nutrient enrichment"
+      ],
+      "answer": "Creation of bare area"
+    },
+    {
+      "question": "Climax concept by:",
+      "options": [
+        "Clements",
+        "Gleason",
+        "Tansley",
+        "Odum"
+      ],
+      "answer": "Clements"
+    },
+    {
+      "question": "Tansley proposed:",
+      "options": [
+        "Monoclimax theory",
+        "Polyclimax theory",
+        "Climatic climax theory",
+        "Initial floristic composition"
+      ],
+      "answer": "Polyclimax theory"
+    }
+  ]
+}

@@ -1,0 +1,954 @@
+{
+  "questions": [
+    {
+      "question": "Disaster mitigation includes:",
+      "options": [
+        "Structural measures",
+        "Only response activities",
+        "Only recovery activities",
+        "Ignoring risks"
+      ],
+      "answer": "Structural measures"
+    },
+    {
+      "question": "Non-structural measure:",
+      "options": [
+        "Building dams",
+        "Education & training",
+        "Reinforcing buildings",
+        "Building embankments"
+      ],
+      "answer": "Education & training"
+    },
+    {
+      "question": "Fire safety equipment includes:",
+      "options": [
+        "Water buckets only",
+        "Sand bags only",
+        "Extinguishers",
+        "Fire alarms only"
+      ],
+      "answer": "Extinguishers"
+    },
+    {
+      "question": "Chemical disasters caused by:",
+      "options": [
+        "Industrial leaks",
+        "Natural gas",
+        "Household chemicals",
+        "Volcanic eruptions"
+      ],
+      "answer": "Industrial leaks"
+    },
+    {
+      "question": "Biological disasters include:",
+      "options": [
+        "Earthquakes",
+        "Pandemics",
+        "Floods",
+        "Cyclones"
+      ],
+      "answer": "Pandemics"
+    },
+    {
+      "question": "Cyclone shelters used for:",
+      "options": [
+        "Storing goods",
+        "Housing animals",
+        "Community protection",
+        "Industrial storage"
+      ],
+      "answer": "Community protection"
+    },
+    {
+      "question": "NDMA formed in:",
+      "options": [
+        "2005",
+        "1995",
+        "2015",
+        "1985"
+      ],
+      "answer": "2005"
+    },
+    {
+      "question": "Disaster risk reduced by:",
+      "options": [
+        "Ignoring warnings",
+        "Lack of planning",
+        "Preparedness",
+        "Building in high-risk zones"
+      ],
+      "answer": "Preparedness"
+    },
+    {
+      "question": "Urban floods caused by:",
+      "options": [
+        "Poor drainage",
+        "Afforestation",
+        "Efficient water management",
+        "Low rainfall"
+      ],
+      "answer": "Poor drainage"
+    },
+    {
+      "question": "Landslide mitigation includes:",
+      "options": [
+        "Deforestation",
+        "Afforestation",
+        "Cutting slopes",
+        "Overgrazing"
+      ],
+      "answer": "Afforestation"
+    },
+    {
+      "question": "Environmental hazard means:",
+      "options": [
+        "Threat to environment & humans",
+        "A benefit to environment",
+        "A natural resource",
+        "A stable condition"
+      ],
+      "answer": "Threat to environment & humans"
+    },
+    {
+      "question": "Types include:",
+      "options": [
+        "Only physical",
+        "Only chemical",
+        "Physical, chemical, biological",
+        "Only biological"
+      ],
+      "answer": "Physical, chemical, biological"
+    },
+    {
+      "question": "Biological hazard includes:",
+      "options": [
+        "Viruses, bacteria",
+        "Radiation",
+        "Loud noise",
+        "Toxic chemicals"
+      ],
+      "answer": "Viruses, bacteria"
+    },
+    {
+      "question": "COVID-19 caused by:",
+      "options": [
+        "A bacterium",
+        "SARS-CoV-2",
+        "Influenza virus",
+        "A fungus"
+      ],
+      "answer": "SARS-CoV-2"
+    },
+    {
+      "question": "Transmission occurs through:",
+      "options": [
+        "Water only",
+        "Insect bites",
+        "Droplets & aerosols",
+        "Contaminated food only"
+      ],
+      "answer": "Droplets & aerosols"
+    },
+    {
+      "question": "Symptoms include:",
+      "options": [
+        "Fever, cough, breathing issues",
+        "Only skin rash",
+        "Only headache",
+        "No symptoms"
+      ],
+      "answer": "Fever, cough, breathing issues"
+    },
+    {
+      "question": "Epidemic means:",
+      "options": [
+        "A global disease",
+        "A disease in animals",
+        "Sudden spread in region",
+        "A cured disease"
+      ],
+      "answer": "Sudden spread in region"
+    },
+    {
+      "question": "Pandemic means:",
+      "options": [
+        "A local outbreak",
+        "Global outbreak",
+        "A seasonal illness",
+        "A rare disease"
+      ],
+      "answer": "Global outbreak"
+    },
+    {
+      "question": "Chemical hazard example:",
+      "options": [
+        "Pesticides",
+        "Virus",
+        "Bacteria",
+        "Sunlight"
+      ],
+      "answer": "Pesticides"
+    },
+    {
+      "question": "Biological hazard controlled by:",
+      "options": [
+        "Building walls",
+        "Ignoring it",
+        "Vaccination",
+        "Chemical sprays"
+      ],
+      "answer": "Vaccination"
+    },
+    {
+      "question": "Environmental health includes:",
+      "options": [
+        "Preventing hazards",
+        "Creating hazards",
+        "Ignoring health",
+        "Only treating diseases"
+      ],
+      "answer": "Preventing hazards"
+    },
+    {
+      "question": "Radiation hazard is:",
+      "options": [
+        "Chemical hazard",
+        "Physical hazard",
+        "Biological hazard",
+        "No hazard"
+      ],
+      "answer": "Physical hazard"
+    },
+    {
+      "question": "COVID-19 prevention includes:",
+      "options": [
+        "Ignoring guidelines",
+        "Attending large gatherings",
+        "Masks, distancing",
+        "No precautions"
+      ],
+      "answer": "Masks, distancing"
+    },
+    {
+      "question": "Climate change increases:",
+      "options": [
+        "Disease spread",
+        "Health security",
+        "Economic stability",
+        "Glacier size"
+      ],
+      "answer": "Disease spread"
+    },
+    {
+      "question": "Hazard management includes:",
+      "options": [
+        "Ignoring risks",
+        "Risk assessment",
+        "Increasing risks",
+        "No planning"
+      ],
+      "answer": "Risk assessment"
+    },
+    {
+      "question": "Lockdowns reduce:",
+      "options": [
+        "Immunity",
+        "Economic activity only",
+        "Transmission speed",
+        "Air quality"
+      ],
+      "answer": "Transmission speed"
+    },
+    {
+      "question": "Hospital waste is:",
+      "options": [
+        "Biohazard",
+        "Non-hazardous",
+        "Recyclable",
+        "Compostable"
+      ],
+      "answer": "Biohazard"
+    },
+    {
+      "question": "Vectors include:",
+      "options": [
+        "Air",
+        "Water",
+        "Mosquitoes",
+        "Food"
+      ],
+      "answer": "Mosquitoes"
+    },
+    {
+      "question": "Airborne diseases spread via:",
+      "options": [
+        "Aerosols",
+        "Contaminated water",
+        "Direct contact",
+        "Insect bites"
+      ],
+      "answer": "Aerosols"
+    },
+    {
+      "question": "Ultraviolet radiation is:",
+      "options": [
+        "Chemical hazard",
+        "Physical hazard",
+        "Biological hazard",
+        "Not a hazard"
+      ],
+      "answer": "Physical hazard"
+    },
+    {
+      "question": "GM crops are:",
+      "options": [
+        "Naturally occurring plants",
+        "Organically grown plants",
+        "Genetically altered plants",
+        "Hybrid plants"
+      ],
+      "answer": "Genetically altered plants"
+    },
+    {
+      "question": "Bt gene comes from:",
+      "options": [
+        "Bacillus thuringiensis",
+        "A fungus",
+        "A virus",
+        "A synthetic source"
+      ],
+      "answer": "Bacillus thuringiensis"
+    },
+    {
+      "question": "Bt toxin kills:",
+      "options": [
+        "All insects",
+        "Weeds",
+        "Bollworms & borers",
+        "Beneficial insects"
+      ],
+      "answer": "Bollworms & borers"
+    },
+    {
+      "question": "GM technology allows:",
+      "options": [
+        "Gene transfer between species",
+        "Only conventional breeding",
+        "No genetic changes",
+        "Only cloning"
+      ],
+      "answer": "Gene transfer between species"
+    },
+    {
+      "question": "Only approved GM crop in India:",
+      "options": [
+        "Bt Brinjal",
+        "GM Mustard",
+        "Bt cotton",
+        "Golden Rice"
+      ],
+      "answer": "Bt cotton"
+    },
+    {
+      "question": "GEAC stands for:",
+      "options": [
+        "Genetic Engineering Approval Committee",
+        "Genetic Engineering Appraisal Committee",
+        "General Environmental Appraisal Committee",
+        "Governmental Engineering Approval Commission"
+      ],
+      "answer": "Genetic Engineering Appraisal Committee"
+    },
+    {
+      "question": "GM crops increase:",
+      "options": [
+        "Yield & pest resistance",
+        "Water requirement",
+        "Need for pesticides",
+        "Biodiversity"
+      ],
+      "answer": "Yield & pest resistance"
+    },
+    {
+      "question": "Bt cotton approved in:",
+      "options": [
+        "1992",
+        "2012",
+        "2002",
+        "1982"
+      ],
+      "answer": "2002"
+    },
+    {
+      "question": "Bt crops reduce need for:",
+      "options": [
+        "Insecticides",
+        "Herbicides",
+        "Fertilizers",
+        "Water"
+      ],
+      "answer": "Insecticides"
+    },
+    {
+      "question": "GM mustard status:",
+      "options": [
+        "Approved and cultivated",
+        "Under review",
+        "Banned",
+        "Never developed"
+      ],
+      "answer": "Under review"
+    },
+    {
+      "question": "GM brinjal faced:",
+      "options": [
+        "Immediate approval",
+        "Export ban",
+        "Moratorium",
+        "Widespread adoption"
+      ],
+      "answer": "Moratorium"
+    },
+    {
+      "question": "DNA modification is called:",
+      "options": [
+        "Genetic engineering",
+        "Hybridization",
+        "Cross-pollination",
+        "Grafting"
+      ],
+      "answer": "Genetic engineering"
+    },
+    {
+      "question": "GM crops reduce losses from:",
+      "options": [
+        "Drought only",
+        "Floods only",
+        "Pests & diseases",
+        "All environmental factors"
+      ],
+      "answer": "Pests & diseases"
+    },
+    {
+      "question": "Resistance management needs:",
+      "options": [
+        "Increased pesticide use",
+        "Refuge planting",
+        "Monoculture",
+        "No action"
+      ],
+      "answer": "Refuge planting"
+    },
+    {
+      "question": "Key motivation for GM crops:",
+      "options": [
+        "Food security",
+        "Aesthetic appeal",
+        "Export restrictions",
+        "Lower nutritional value"
+      ],
+      "answer": "Food security"
+    },
+    {
+      "question": "GM crops undergo:",
+      "options": [
+        "No trials",
+        "Single lab test",
+        "Multi-stage field trials",
+        "Only greenhouse trials"
+      ],
+      "answer": "Multi-stage field trials"
+    },
+    {
+      "question": "Bt cotton area in India:",
+      "options": [
+        "<10% cotton fields",
+        ">90% cotton fields",
+        "50% cotton fields",
+        "Not grown in India"
+      ],
+      "answer": ">90% cotton fields"
+    },
+    {
+      "question": "GM risks include:",
+      "options": [
+        "Resistance & ecological impact",
+        "Higher yields only",
+        "No risks",
+        "Better taste only"
+      ],
+      "answer": "Resistance & ecological impact"
+    },
+    {
+      "question": "Bt crops safe for:",
+      "options": [
+        "Insects",
+        "Pests",
+        "Humans",
+        "Weeds"
+      ],
+      "answer": "Humans"
+    },
+    {
+      "question": "GM crops regulated by:",
+      "options": [
+        "Ministry of Agriculture",
+        "MoEFCC",
+        "Ministry of Health",
+        "No regulation"
+      ],
+      "answer": "MoEFCC"
+    },
+    {
+      "question": "Air pollution is contamination of:",
+      "options": [
+        "Indoor & outdoor air",
+        "Only outdoor air",
+        "Only indoor air",
+        "Water bodies"
+      ],
+      "answer": "Indoor & outdoor air"
+    },
+    {
+      "question": "Major air pollutants include:",
+      "options": [
+        "Oxygen and Nitrogen",
+        "Water vapor",
+        "PM, CO, O₃, NO₂, SO₂",
+        "Only CO₂"
+      ],
+      "answer": "PM, CO, O₃, NO₂, SO₂"
+    },
+    {
+      "question": "Natural air pollution source:",
+      "options": [
+        "Volcanoes",
+        "Factories",
+        "Vehicles",
+        "Power plants"
+      ],
+      "answer": "Volcanoes"
+    },
+    {
+      "question": "Biggest anthropogenic source:",
+      "options": [
+        "Agriculture",
+        "Burning fossil fuels",
+        "Deforestation",
+        "Construction"
+      ],
+      "answer": "Burning fossil fuels"
+    },
+    {
+      "question": "Livestock mainly emits:",
+      "options": [
+        "Carbon dioxide",
+        "Nitrous oxide",
+        "Methane",
+        "Sulfur dioxide"
+      ],
+      "answer": "Methane"
+    },
+    {
+      "question": "Primary pollutants are:",
+      "options": [
+        "Directly emitted",
+        "Formed in atmosphere",
+        "Less harmful",
+        "Only natural"
+      ],
+      "answer": "Directly emitted"
+    },
+    {
+      "question": "Secondary pollutants form by:",
+      "options": [
+        "Direct emission",
+        "Chemical reactions in atmosphere",
+        "Natural processes only",
+        "Volcanic eruptions"
+      ],
+      "answer": "Chemical reactions in atmosphere"
+    },
+    {
+      "question": "Photochemical smog is caused by:",
+      "options": [
+        "SO₂ + fog",
+        "CO + sunlight",
+        "NOx + VOCs + sunlight",
+        "PM + water vapor"
+      ],
+      "answer": "NOx + VOCs + sunlight"
+    },
+    {
+      "question": "Carbon monoxide is dangerous because:",
+      "options": [
+        "It is a greenhouse gas",
+        "Combines with hemoglobin",
+        "Causes acid rain",
+        "Destroys ozone layer"
+      ],
+      "answer": "Combines with hemoglobin"
+    },
+    {
+      "question": "CO₂ contributes to:",
+      "options": [
+        "Greenhouse effect",
+        "Ozone depletion",
+        "Acid rain",
+        "Smog formation"
+      ],
+      "answer": "Greenhouse effect"
+    },
+    {
+      "question": "Major NOx source:",
+      "options": [
+        "Agriculture",
+        "Volcanoes",
+        "Vehicle emissions",
+        "Forests"
+      ],
+      "answer": "Vehicle emissions"
+    },
+    {
+      "question": "SO₂ mainly comes from:",
+      "options": [
+        "Coal burning",
+        "Vehicle exhaust",
+        "Agriculture",
+        "Deforestation"
+      ],
+      "answer": "Coal burning"
+    },
+    {
+      "question": "Ozone at ground level is:",
+      "options": [
+        "Beneficial",
+        "Harmful pollutant",
+        "Naturally occurring",
+        "Not a pollutant"
+      ],
+      "answer": "Harmful pollutant"
+    },
+    {
+      "question": "SPM includes:",
+      "options": [
+        "Solid + liquid particles",
+        "Only gases",
+        "Only liquids",
+        "Only solid particles"
+      ],
+      "answer": "Solid + liquid particles"
+    },
+    {
+      "question": "VOCs come from:",
+      "options": [
+        "Power plants",
+        "Agriculture",
+        "Solvents & industrial emissions",
+        "Volcanoes"
+      ],
+      "answer": "Solvents & industrial emissions"
+    },
+    {
+      "question": "Chronic air pollution leads to:",
+      "options": [
+        "Immediate death",
+        "Asthma & bronchitis",
+        "Improved lung function",
+        "No health effects"
+      ],
+      "answer": "Asthma & bronchitis"
+    },
+    {
+      "question": "Fine PM (PM2.5) mainly affects:",
+      "options": [
+        "Skin",
+        "Digestive system",
+        "Lungs & heart",
+        "Bones"
+      ],
+      "answer": "Lungs & heart"
+    },
+    {
+      "question": "Catalytic converters reduce:",
+      "options": [
+        "CO, NOx, HC",
+        "SO₂ and PM",
+        "Only CO₂",
+        "Ozone"
+      ],
+      "answer": "CO, NOx, HC"
+    },
+    {
+      "question": "Lime scrubbers remove:",
+      "options": [
+        "NOx",
+        "SO₂",
+        "CO",
+        "PM"
+      ],
+      "answer": "SO₂"
+    },
+    {
+      "question": "Smog is formed by:",
+      "options": [
+        "Ozone + PM",
+        "CO₂ + water",
+        "SO₂ + fog",
+        "NOx only"
+      ],
+      "answer": "Ozone + PM"
+    },
+    {
+      "question": "Trains pollute indirectly via:",
+      "options": [
+        "Direct emissions",
+        "Noise",
+        "Electricity production",
+        "Vibrations"
+      ],
+      "answer": "Electricity production"
+    },
+    {
+      "question": "Ground-level ozone is:",
+      "options": [
+        "Secondary pollutant",
+        "Primary pollutant",
+        "Not a pollutant",
+        "Natural component of air"
+      ],
+      "answer": "Secondary pollutant"
+    },
+    {
+      "question": "PM can be:",
+      "options": [
+        "Only primary",
+        "Primary or secondary",
+        "Only secondary",
+        "Neither"
+      ],
+      "answer": "Primary or secondary"
+    },
+    {
+      "question": "Air pollution causes:",
+      "options": [
+        "Economic growth",
+        "Improved health",
+        "Mortality & morbidity",
+        "Increased biodiversity"
+      ],
+      "answer": "Mortality & morbidity"
+    },
+    {
+      "question": "Natural PM source:",
+      "options": [
+        "Sea salt, dust",
+        "Industrial emissions",
+        "Vehicle exhaust",
+        "Construction activities"
+      ],
+      "answer": "Sea salt, dust"
+    },
+    {
+      "question": "Industrial stacks release:",
+      "options": [
+        "Only steam",
+        "SO₂ + NOx + PM",
+        "Only CO₂",
+        "Oxygen"
+      ],
+      "answer": "SO₂ + NOx + PM"
+    },
+    {
+      "question": "Forest fires produce:",
+      "options": [
+        "Oxygen",
+        "Water vapor",
+        "CO₂ + CO + PM",
+        "Only ashes"
+      ],
+      "answer": "CO₂ + CO + PM"
+    },
+    {
+      "question": "Long exposure to CO causes:",
+      "options": [
+        "Headache, coma, death",
+        "Improved breathing",
+        "Increased energy",
+        "No effect"
+      ],
+      "answer": "Headache, coma, death"
+    },
+    {
+      "question": "VOCs can cause:",
+      "options": [
+        "Improved health",
+        "Eye irritation & cancer",
+        "Stronger bones",
+        "Better sleep"
+      ],
+      "answer": "Eye irritation & cancer"
+    },
+    {
+      "question": "Best way to reduce air pollution:",
+      "options": [
+        "Use more filters",
+        "Move factories",
+        "Reduce emissions at source",
+        "Plant more indoor plants"
+      ],
+      "answer": "Reduce emissions at source"
+    },
+    {
+      "question": "WHO defines harmful noise as:",
+      "options": [
+        "Any sound",
+        "Sounds harmful to health",
+        "Loud music only",
+        "Sounds above 150 dB"
+      ],
+      "answer": "Sounds harmful to health"
+    },
+    {
+      "question": "Unit of sound:",
+      "options": [
+        "dB",
+        "Hz",
+        "Pascal",
+        "Watt"
+      ],
+      "answer": "dB"
+    },
+    {
+      "question": "Safe limit (long exposure):",
+      "options": [
+        "65 dB",
+        "75 dB",
+        "85 dB",
+        "100 dB"
+      ],
+      "answer": "85 dB"
+    },
+    {
+      "question": "Noise above 120 dB causes:",
+      "options": [
+        "Pleasure",
+        "Immediate hearing damage",
+        "No effect",
+        "Sleepiness"
+      ],
+      "answer": "Immediate hearing damage"
+    },
+    {
+      "question": "Major noise source:",
+      "options": [
+        "Transportation",
+        "Libraries",
+        "Forests",
+        "Gardens"
+      ],
+      "answer": "Transportation"
+    },
+    {
+      "question": "Industrial noise includes:",
+      "options": [
+        "Bird songs",
+        "Flowing water",
+        "Compressors & generators",
+        "Whispering"
+      ],
+      "answer": "Compressors & generators"
+    },
+    {
+      "question": "Aircraft noise is harmful during:",
+      "options": [
+        "Cruising at altitude",
+        "Take-off & landing",
+        "Parking",
+        "Maintenance"
+      ],
+      "answer": "Take-off & landing"
+    },
+    {
+      "question": "Construction noise includes:",
+      "options": [
+        "Drilling & bulldozers",
+        "People talking",
+        "Wind blowing",
+        "Light music"
+      ],
+      "answer": "Drilling & bulldozers"
+    },
+    {
+      "question": "Firecrackers are:",
+      "options": [
+        "Continuous low-level noise",
+        "Melodious sounds",
+        "Sudden high-intensity noise sources",
+        "Silent"
+      ],
+      "answer": "Sudden high-intensity noise sources"
+    },
+    {
+      "question": "Household sources include:",
+      "options": [
+        "Books",
+        "Mixers, TV, AC",
+        "Plants",
+        "Furniture"
+      ],
+      "answer": "Mixers, TV, AC"
+    },
+    {
+      "question": "Noise pollution causes:",
+      "options": [
+        "Hearing loss",
+        "Improved concentration",
+        "Better sleep",
+        "Stronger memory"
+      ],
+      "answer": "Hearing loss"
+    },
+    {
+      "question": "Noise increases:",
+      "options": [
+        "Calmness",
+        "Relaxation",
+        "Stress & hypertension",
+        "Productivity"
+      ],
+      "answer": "Stress & hypertension"
+    },
+    {
+      "question": "Wildlife affected due to:",
+      "options": [
+        "Disturbed communication",
+        "More food availability",
+        "Safer habitats",
+        "Less predation"
+      ],
+      "answer": "Disturbed communication"
+    },
+    {
+      "question": "Children face:",
+      "options": [
+        "Improved learning",
+        "Cognitive impairment",
+        "Better memory",
+        "Faster development"
+      ],
+      "answer": "Cognitive impairment"
+    },
+    {
+      "question": "Underwater noise affects:",
+      "options": [
+        "Land animals",
+        "Birds",
+        "Whales & dolphins",
+        "Desert plants"
+      ],
+      "answer": "Whales & dolphins"
+    }
+  ]
+}

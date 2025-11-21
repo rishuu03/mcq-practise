@@ -1,0 +1,964 @@
+{
+  "questions": [
+    {
+      "question": "India pledged net-zero by:",
+      "options": [
+        "2050",
+        "2060",
+        "2070",
+        "2047"
+      ],
+      "answer": "2070"
+    },
+    {
+      "question": "Sustainable development means:",
+      "options": [
+        "Meeting present needs without harming future",
+        "Focusing only on economic growth",
+        "Exploiting resources for present gain",
+        "Stopping all development"
+      ],
+      "answer": "Meeting present needs without harming future"
+    },
+    {
+      "question": "SDGs adopted in:",
+      "options": [
+        "2000",
+        "2010",
+        "2015",
+        "2020"
+      ],
+      "answer": "2015"
+    },
+    {
+      "question": "Number of SDGs:",
+      "options": [
+        "15",
+        "17",
+        "20",
+        "12"
+      ],
+      "answer": "17"
+    },
+    {
+      "question": "SDG 1:",
+      "options": [
+        "No poverty",
+        "Zero hunger",
+        "Good health",
+        "Quality education"
+      ],
+      "answer": "No poverty"
+    },
+    {
+      "question": "SDG 2:",
+      "options": [
+        "No poverty",
+        "Good health",
+        "Zero hunger",
+        "Gender equality"
+      ],
+      "answer": "Zero hunger"
+    },
+    {
+      "question": "SDG 3:",
+      "options": [
+        "Quality education",
+        "Good health & wellbeing",
+        "Clean water",
+        "Decent work"
+      ],
+      "answer": "Good health & wellbeing"
+    },
+    {
+      "question": "SDG 4:",
+      "options": [
+        "Quality education",
+        "Gender equality",
+        "Clean energy",
+        "Climate action"
+      ],
+      "answer": "Quality education"
+    },
+    {
+      "question": "SDG 5:",
+      "options": [
+        "Clean water",
+        "Decent work",
+        "Gender equality",
+        "Life on land"
+      ],
+      "answer": "Gender equality"
+    },
+    {
+      "question": "SDG 6:",
+      "options": [
+        "Affordable & clean energy",
+        "Clean water & sanitation",
+        "Sustainable cities",
+        "Responsible consumption"
+      ],
+      "answer": "Clean water & sanitation"
+    },
+    {
+      "question": "SDG 7:",
+      "options": [
+        "Affordable & clean energy",
+        "Climate action",
+        "Life below water",
+        "Peace & justice"
+      ],
+      "answer": "Affordable & clean energy"
+    },
+    {
+      "question": "SDG 13:",
+      "options": [
+        "Life on land",
+        "Climate action",
+        "Peace & justice",
+        "Partnerships"
+      ],
+      "answer": "Climate action"
+    },
+    {
+      "question": "SDG 14:",
+      "options": [
+        "Life on land",
+        "Peace & justice",
+        "Life below water",
+        "Responsible consumption"
+      ],
+      "answer": "Life below water"
+    },
+    {
+      "question": "SDG 15:",
+      "options": [
+        "Life on land",
+        "Climate action",
+        "Partnerships",
+        "Quality education"
+      ],
+      "answer": "Life on land"
+    },
+    {
+      "question": "SDG 16:",
+      "options": [
+        "Gender equality",
+        "Peace, justice, institutions",
+        "Clean water",
+        "Zero hunger"
+      ],
+      "answer": "Peace, justice, institutions"
+    },
+    {
+      "question": "SDG 17:",
+      "options": [
+        "No poverty",
+        "Good health",
+        "Partnerships for goals",
+        "Climate action"
+      ],
+      "answer": "Partnerships for goals"
+    },
+    {
+      "question": "Greenhouse gases allow which radiation to pass through?",
+      "options": [
+        "Visible light",
+        "UV radiation",
+        "Infrared radiation",
+        "X-rays"
+      ],
+      "answer": "Visible light"
+    },
+    {
+      "question": "Earth re-emits absorbed solar energy as:",
+      "options": [
+        "UV radiation",
+        "Visible light",
+        "Infrared radiation",
+        "Gamma rays"
+      ],
+      "answer": "Infrared radiation"
+    },
+    {
+      "question": "Global warming is mainly caused by:",
+      "options": [
+        "Ozone depletion",
+        "Increased GHGs due to humans",
+        "Volcanic eruptions",
+        "Solar flares"
+      ],
+      "answer": "Increased GHGs due to humans"
+    },
+    {
+      "question": "Ozone at ground level forms:",
+      "options": [
+        "Acid rain",
+        "The ozone layer",
+        "Smog",
+        "Clean air"
+      ],
+      "answer": "Smog"
+    },
+    {
+      "question": "Greenhouse gases include:",
+      "options": [
+        "CO₂, CH₄, N₂O, H₂O",
+        "O₂, N₂, Ar",
+        "Only CO₂",
+        "Only H₂O"
+      ],
+      "answer": "CO₂, CH₄, N₂O, H₂O"
+    },
+    {
+      "question": "Fluorinated gases are how many times stronger than CO₂?",
+      "options": [
+        "100x",
+        "1000x",
+        "23,000×",
+        "Same strength"
+      ],
+      "answer": "23,000×"
+    },
+    {
+      "question": "CO₂ concentration currently is around:",
+      "options": [
+        "300 ppm",
+        "414.8 ppm",
+        "500 ppm",
+        "200 ppm"
+      ],
+      "answer": "414.8 ppm"
+    },
+    {
+      "question": "Sea level rise since 1880 is:",
+      "options": [
+        "8 inches",
+        "2 inches",
+        "20 inches",
+        "1 inch"
+      ],
+      "answer": "8 inches"
+    },
+    {
+      "question": "Expected sea rise by 2100:",
+      "options": [
+        "Less than 1 foot",
+        "10-12 feet",
+        "1–8 feet",
+        "No rise expected"
+      ],
+      "answer": "1–8 feet"
+    },
+    {
+      "question": "CH₄ is mainly released from:",
+      "options": [
+        "Livestock farming",
+        "Burning fossil fuels",
+        "Deforestation",
+        "Volcanoes"
+      ],
+      "answer": "Livestock farming"
+    },
+    {
+      "question": "N₂O emissions come from:",
+      "options": [
+        "Industrial processes",
+        "Volcanic eruptions",
+        "Fertilizers",
+        "Forests"
+      ],
+      "answer": "Fertilizers"
+    },
+    {
+      "question": "Climate change causes species to vanish ___ times faster:",
+      "options": [
+        "10x",
+        "114×",
+        "500x",
+        "2x"
+      ],
+      "answer": "114×"
+    },
+    {
+      "question": "Deforestation leads to increased:",
+      "options": [
+        "O₂",
+        "N₂",
+        "CO₂",
+        "O₃"
+      ],
+      "answer": "CO₂"
+    },
+    {
+      "question": "Natural greenhouse effect is:",
+      "options": [
+        "Essential for life",
+        "Harmful to life",
+        "A recent phenomenon",
+        "Caused by humans"
+      ],
+      "answer": "Essential for life"
+    },
+    {
+      "question": "Human-enhanced warming is called:",
+      "options": [
+        "Ice age",
+        "Global warming",
+        "Natural cycle",
+        "Ozone depletion"
+      ],
+      "answer": "Global warming"
+    },
+    {
+      "question": "Which surfaces absorb more heat?",
+      "options": [
+        "Light surfaces",
+        "White surfaces",
+        "Dark surfaces",
+        "Reflective surfaces"
+      ],
+      "answer": "Dark surfaces"
+    },
+    {
+      "question": "Permafrost melting releases:",
+      "options": [
+        "CO₂ + CH₄",
+        "Only O₂",
+        "Only N₂",
+        "Water vapor only"
+      ],
+      "answer": "CO₂ + CH₄"
+    },
+    {
+      "question": "Which region warms \"twice as fast\"?",
+      "options": [
+        "Equator",
+        "Antarctica",
+        "Arctic",
+        "Deserts"
+      ],
+      "answer": "Arctic"
+    },
+    {
+      "question": "More CO₂ dissolving in oceans causes:",
+      "options": [
+        "Ocean cooling",
+        "Ocean acidification",
+        "Ocean basification",
+        "Increased marine life"
+      ],
+      "answer": "Ocean acidification"
+    },
+    {
+      "question": "Acidification affects:",
+      "options": [
+        "Sharks",
+        "Whales",
+        "Corals & molluscs",
+        "All fish equally"
+      ],
+      "answer": "Corals & molluscs"
+    },
+    {
+      "question": "Climate change leads to:",
+      "options": [
+        "More severe heat waves",
+        "Milder winters everywhere",
+        "Less frequent storms",
+        "Stable weather patterns"
+      ],
+      "answer": "More severe heat waves"
+    },
+    {
+      "question": "Main natural cause of climate change:",
+      "options": [
+        "Human activity",
+        "Solar output variation",
+        "Deforestation",
+        "Industrial pollution"
+      ],
+      "answer": "Solar output variation"
+    },
+    {
+      "question": "Volcanoes cause:",
+      "options": [
+        "Long-term warming",
+        "Ozone layer formation",
+        "Short-term cooling",
+        "No effect on climate"
+      ],
+      "answer": "Short-term cooling"
+    },
+    {
+      "question": "Urban heat island effect is due to:",
+      "options": [
+        "Concrete & dark surfaces",
+        "Many trees and parks",
+        "High wind speeds",
+        "Low population density"
+      ],
+      "answer": "Concrete & dark surfaces"
+    },
+    {
+      "question": "Melting ice reduces:",
+      "options": [
+        "Sea level",
+        "Albedo",
+        "Ocean temperature",
+        "Greenhouse gases"
+      ],
+      "answer": "Albedo"
+    },
+    {
+      "question": "More greenhouse gases mean:",
+      "options": [
+        "Lower temperature",
+        "More reflected sunlight",
+        "Higher temperature & trapped IR",
+        "A new ice age"
+      ],
+      "answer": "Higher temperature & trapped IR"
+    },
+    {
+      "question": "GHG strongest per molecule:",
+      "options": [
+        "CO₂",
+        "Fluorinated gases",
+        "Methane",
+        "Water vapor"
+      ],
+      "answer": "Fluorinated gases"
+    },
+    {
+      "question": "Transportation sector emits mainly:",
+      "options": [
+        "CO₂",
+        "Methane",
+        "N₂O",
+        "Fluorinated gases"
+      ],
+      "answer": "CO₂"
+    },
+    {
+      "question": "Agriculture emits mostly:",
+      "options": [
+        "CO₂",
+        "Fluorinated gases",
+        "Methane",
+        "Ozone"
+      ],
+      "answer": "Methane"
+    },
+    {
+      "question": "Main cause of ground-level ozone:",
+      "options": [
+        "Volcanic eruptions",
+        "Pollution + heat",
+        "Natural atmospheric processes",
+        "Forest fires"
+      ],
+      "answer": "Pollution + heat"
+    },
+    {
+      "question": "Warmer oceans lead to:",
+      "options": [
+        "Stronger storms",
+        "Weaker storms",
+        "Fewer storms",
+        "No change in storms"
+      ],
+      "answer": "Stronger storms"
+    },
+    {
+      "question": "Which is NOT a GHG?",
+      "options": [
+        "CH₄",
+        "N₂O",
+        "O₂",
+        "CO₂"
+      ],
+      "answer": "O₂"
+    },
+    {
+      "question": "Glacial melt contributes to:",
+      "options": [
+        "Lower sea level",
+        "Sea-level rise",
+        "Cooler oceans",
+        "More land area"
+      ],
+      "answer": "Sea-level rise"
+    },
+    {
+      "question": "CO₂ stays in atmosphere for:",
+      "options": [
+        "A few days",
+        "A few years",
+        "Hundreds of years",
+        "A few hours"
+      ],
+      "answer": "Hundreds of years"
+    },
+    {
+      "question": "Human activities cause:",
+      "options": [
+        "Enhanced greenhouse effect",
+        "Natural greenhouse effect",
+        "Ozone hole",
+        "Ice age"
+      ],
+      "answer": "Enhanced greenhouse effect"
+    },
+    {
+      "question": "Climate change increases:",
+      "options": [
+        "Life expectancy",
+        "Food security",
+        "Death rates",
+        "Economic stability"
+      ],
+      "answer": "Death rates"
+    },
+    {
+      "question": "Extreme rainfall + drought increase due to:",
+      "options": [
+        "Stable temperatures",
+        "Temperature rise",
+        "Decreased evaporation",
+        "Afforestation"
+      ],
+      "answer": "Temperature rise"
+    },
+    {
+      "question": "Ocean warming causes:",
+      "options": [
+        "Coral bleaching",
+        "Coral growth",
+        "More sea ice",
+        "Healthier marine ecosystems"
+      ],
+      "answer": "Coral bleaching"
+    },
+    {
+      "question": "Renewable energy reduces:",
+      "options": [
+        "Energy costs",
+        "Energy supply",
+        "GHG emissions",
+        "Economic growth"
+      ],
+      "answer": "GHG emissions"
+    },
+    {
+      "question": "Which GHG is highest in concentration?",
+      "options": [
+        "CO₂",
+        "Methane",
+        "N₂O",
+        "Fluorinated gases"
+      ],
+      "answer": "CO₂"
+    },
+    {
+      "question": "Carbon sequestration means:",
+      "options": [
+        "Short-term CO₂ release",
+        "Long-term CO₂ storage",
+        "CO₂ production",
+        "Ignoring CO₂"
+      ],
+      "answer": "Long-term CO₂ storage"
+    },
+    {
+      "question": "Natural carbon sinks include:",
+      "options": [
+        "Forests, soils, oceans",
+        "Factories, cities",
+        "Roads, buildings",
+        "Deserts, parking lots"
+      ],
+      "answer": "Forests, soils, oceans"
+    },
+    {
+      "question": "Ocean absorbs how much human CO₂?",
+      "options": [
+        "5%",
+        "10%",
+        "25%",
+        "50%"
+      ],
+      "answer": "25%"
+    },
+    {
+      "question": "Soil contains:",
+      "options": [
+        "More carbon than vegetation + air",
+        "Less carbon than air",
+        "No carbon",
+        "Less carbon than vegetation"
+      ],
+      "answer": "More carbon than vegetation + air"
+    },
+    {
+      "question": "Terrestrial sequestration includes:",
+      "options": [
+        "Ocean fertilization",
+        "Afforestation & reforestation",
+        "Geological storage",
+        "Mineral carbonation"
+      ],
+      "answer": "Afforestation & reforestation"
+    },
+    {
+      "question": "Proforestation means:",
+      "options": [
+        "Cutting down old forests",
+        "Planting new forests",
+        "Protecting existing forests",
+        "Monoculture forestry"
+      ],
+      "answer": "Protecting existing forests"
+    },
+    {
+      "question": "Seaweed farming removes:",
+      "options": [
+        "53 gigatonnes CO₂/year (if scaled)",
+        "1 gigatonne CO₂/year",
+        "100 gigatonnes CO₂/year",
+        "No CO₂"
+      ],
+      "answer": "53 gigatonnes CO₂/year (if scaled)"
+    },
+    {
+      "question": "Biochar is produced by:",
+      "options": [
+        "Composting",
+        "Pyrolysis",
+        "Incineration",
+        "Fermentation"
+      ],
+      "answer": "Pyrolysis"
+    },
+    {
+      "question": "BECCS stands for:",
+      "options": [
+        "Bio-Energy Carbon Capture System",
+        "Basic Energy Carbon Capture & Storage",
+        "Bioenergy with carbon capture & storage",
+        "Biomass Energy & Carbon Capture"
+      ],
+      "answer": "Bioenergy with carbon capture & storage"
+    },
+    {
+      "question": "CO₂ injection under ocean uses:",
+      "options": [
+        "Dilute injection >1000m",
+        "Concentrated surface injection",
+        "Shallow water injection",
+        "Injection into marine life"
+      ],
+      "answer": "Dilute injection >1000m"
+    },
+    {
+      "question": "Solid CO₂ placed on seabed forms:",
+      "options": [
+        "CO₂ gas",
+        "CO₂ hydrates",
+        "Dry ice",
+        "Liquid CO₂"
+      ],
+      "answer": "CO₂ hydrates"
+    },
+    {
+      "question": "Geological sequestration stores carbon in:",
+      "options": [
+        "Atmosphere",
+        "Oceans",
+        "Depleted oil & gas reservoirs",
+        "Forests"
+      ],
+      "answer": "Depleted oil & gas reservoirs"
+    },
+    {
+      "question": "Deep saline formations are used for:",
+      "options": [
+        "CO₂ storage",
+        "Water desalination",
+        "Salt mining",
+        "Geothermal energy"
+      ],
+      "answer": "CO₂ storage"
+    },
+    {
+      "question": "Mineral carbonation forms:",
+      "options": [
+        "Acids",
+        "Carbonates",
+        "Gases",
+        "Pure carbon"
+      ],
+      "answer": "Carbonates"
+    },
+    {
+      "question": "Soil carbon increases using:",
+      "options": [
+        "Intensive tillage",
+        "Monoculture",
+        "No-till farming",
+        "Heavy fertilization"
+      ],
+      "answer": "No-till farming"
+    },
+    {
+      "question": "Peat bogs store:",
+      "options": [
+        "Partially decayed biomass",
+        "Fresh plants",
+        "Sand and gravel",
+        "Water only"
+      ],
+      "answer": "Partially decayed biomass"
+    },
+    {
+      "question": "Oceans sequestrate carbon by:",
+      "options": [
+        "Fish respiration",
+        "Phytoplankton photosynthesis",
+        "Wave action",
+        "Underwater volcanoes"
+      ],
+      "answer": "Phytoplankton photosynthesis"
+    },
+    {
+      "question": "Bioenergy crops help by:",
+      "options": [
+        "Fixing CO₂ in biomass",
+        "Releasing methane",
+        "Depleting soil nutrients",
+        "Using excess water"
+      ],
+      "answer": "Fixing CO₂ in biomass"
+    },
+    {
+      "question": "Direct air capture stores carbon via:",
+      "options": [
+        "Chemical absorption",
+        "Physical filtration",
+        "Biological processes",
+        "Photosynthesis"
+      ],
+      "answer": "Chemical absorption"
+    },
+    {
+      "question": "Best long-term storage is:",
+      "options": [
+        "Forests",
+        "Geological formations",
+        "Oceans",
+        "Soils"
+      ],
+      "answer": "Geological formations"
+    },
+    {
+      "question": "Marine sequestration risk:",
+      "options": [
+        "Ocean cooling",
+        "Increased pH",
+        "Ocean acidification",
+        "No risks"
+      ],
+      "answer": "Ocean acidification"
+    },
+    {
+      "question": "Fastest sequestration method:",
+      "options": [
+        "Forest growth",
+        "Geological storage",
+        "Mineral carbonation",
+        "Ocean fertilization"
+      ],
+      "answer": "Forest growth"
+    },
+    {
+      "question": "CO₂ density underwater is:",
+      "options": [
+        "Less than seawater",
+        "1.5× seawater (hydrates)",
+        "Same as seawater",
+        "10x seawater"
+      ],
+      "answer": "1.5× seawater (hydrates)"
+    },
+    {
+      "question": "Deep-sea injection depth:",
+      "options": [
+        "100m",
+        "500m",
+        "3000m (sediments)",
+        "Surface level"
+      ],
+      "answer": "3000m (sediments)"
+    },
+    {
+      "question": "Carbon sink example:",
+      "options": [
+        "Amazon forest",
+        "A large city",
+        "A factory",
+        "A parking lot"
+      ],
+      "answer": "Amazon forest"
+    },
+    {
+      "question": "Carbon sequestration reduces:",
+      "options": [
+        "Oxygen levels",
+        "Biodiversity",
+        "Global warming",
+        "Ozone layer"
+      ],
+      "answer": "Global warming"
+    },
+    {
+      "question": "Most efficient natural sink:",
+      "options": [
+        "Oceans",
+        "Forests",
+        "Soils",
+        "Grasslands"
+      ],
+      "answer": "Oceans"
+    },
+    {
+      "question": "Crop residues improve:",
+      "options": [
+        "Pest problems",
+        "Soil carbon",
+        "Soil erosion",
+        "Water runoff"
+      ],
+      "answer": "Soil carbon"
+    },
+    {
+      "question": "A major disadvantage of ocean sequestration:",
+      "options": [
+        "It's too fast",
+        "It's too cheap",
+        "Ecosystem disturbance",
+        "It removes too much CO₂"
+      ],
+      "answer": "Ecosystem disturbance"
+    },
+    {
+      "question": "Biochar added to soil increases:",
+      "options": [
+        "Fertility & carbon",
+        "Acidity",
+        "Erosion",
+        "Pest population"
+      ],
+      "answer": "Fertility & carbon"
+    },
+    {
+      "question": "CO₂ captured from smoke stacks is:",
+      "options": [
+        "Non-point-source capture",
+        "Point-source capture",
+        "Direct air capture",
+        "Impossible to capture"
+      ],
+      "answer": "Point-source capture"
+    },
+    {
+      "question": "Algal blooms caused by iron fertilization increase:",
+      "options": [
+        "Water temperature",
+        "Ocean acidity",
+        "Carbon uptake",
+        "Fish populations"
+      ],
+      "answer": "Carbon uptake"
+    },
+    {
+      "question": "Major challenge for BECCS:",
+      "options": [
+        "High cost & land requirement",
+        "Too simple",
+        "Low efficiency",
+        "No CO₂ capture"
+      ],
+      "answer": "High cost & land requirement"
+    },
+    {
+      "question": "Afforestation means:",
+      "options": [
+        "Cutting down forests",
+        "Planting trees where none existed",
+        "Managing existing forests",
+        "Burning forests"
+      ],
+      "answer": "Planting trees where none existed"
+    },
+    {
+      "question": "Most stable storage method:",
+      "options": [
+        "Forests",
+        "Soils",
+        "Mineralization",
+        "Oceans"
+      ],
+      "answer": "Mineralization"
+    },
+    {
+      "question": "Which sector offers largest sequestration potential?",
+      "options": [
+        "Forestry",
+        "Agriculture",
+        "Industrial",
+        "Oceanic"
+      ],
+      "answer": "Forestry"
+    },
+    {
+      "question": "Wetlands store carbon as:",
+      "options": [
+        "Minerals",
+        "Organic sediment",
+        "Water",
+        "Living plants only"
+      ],
+      "answer": "Organic sediment"
+    },
+    {
+      "question": "Methane can be oxidized to:",
+      "options": [
+        "CO₂",
+        "CH₃",
+        "H₂O",
+        "O₂"
+      ],
+      "answer": "CO₂"
+    },
+    {
+      "question": "Blue carbon refers to:",
+      "options": [
+        "Forest carbon",
+        "Soil carbon",
+        "Coastal & ocean ecosystems",
+        "Atmospheric carbon"
+      ],
+      "answer": "Coastal & ocean ecosystems"
+    },
+    {
+      "question": "Deforestation reduces:",
+      "options": [
+        "Carbon storage",
+        "CO₂ emissions",
+        "Soil erosion",
+        "Flooding"
+      ],
+      "answer": "Carbon storage"
+    }
+  ]
+}

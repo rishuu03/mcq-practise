@@ -1,0 +1,934 @@
+{
+  "questions": [
+    {
+      "question": "Environmental health monitoring involves:",
+      "options": [
+        "Occasional data collection",
+        "Random checks",
+        "Systematic data collection",
+        "No data collection"
+      ],
+      "answer": "Systematic data collection"
+    },
+    {
+      "question": "Aim of monitoring is:",
+      "options": [
+        "Increase risk",
+        "Detect risk & protect health",
+        "Ignore risk",
+        "Create risk"
+      ],
+      "answer": "Detect risk & protect health"
+    },
+    {
+      "question": "Sensors collect data from:",
+      "options": [
+        "Air, water, soil",
+        "Only air",
+        "Only water",
+        "Only soil"
+      ],
+      "answer": "Air, water, soil"
+    },
+    {
+      "question": "AI helps by:",
+      "options": [
+        "Creating data",
+        "Deleting data",
+        "Analyzing huge datasets",
+        "Ignoring data"
+      ],
+      "answer": "Analyzing huge datasets"
+    },
+    {
+      "question": "AI monitors:",
+      "options": [
+        "Only weather",
+        "Air & water pollution",
+        "Only animal behavior",
+        "Social media trends"
+      ],
+      "answer": "Air & water pollution"
+    },
+    {
+      "question": "AI flood prediction uses:",
+      "options": [
+        "Real-time data",
+        "Historical data only",
+        "Guesses",
+        "Astrology"
+      ],
+      "answer": "Real-time data"
+    },
+    {
+      "question": "Conservation uses AI for:",
+      "options": [
+        "Building roads",
+        "Urban planning",
+        "Habitat mapping",
+        "Industrial development"
+      ],
+      "answer": "Habitat mapping"
+    },
+    {
+      "question": "Camera traps are used for:",
+      "options": [
+        "Wildlife monitoring",
+        "Traffic monitoring",
+        "Weather forecasting",
+        "Security in cities"
+      ],
+      "answer": "Wildlife monitoring"
+    },
+    {
+      "question": "AI detects illegal activities like:",
+      "options": [
+        "Legal fishing",
+        "Poaching & logging",
+        "Sustainable farming",
+        "Ecotourism"
+      ],
+      "answer": "Poaching & logging"
+    },
+    {
+      "question": "IoT sensors provide:",
+      "options": [
+        "Delayed data",
+        "Old data",
+        "Real-time data",
+        "Incorrect data"
+      ],
+      "answer": "Real-time data"
+    },
+    {
+      "question": "Water sensors monitor:",
+      "options": [
+        "pH, DO, turbidity",
+        "Only temperature",
+        "Only flow rate",
+        "Only color"
+      ],
+      "answer": "pH, DO, turbidity"
+    },
+    {
+      "question": "Soil sensors detect:",
+      "options": [
+        "Only temperature",
+        "Only color",
+        "Moisture, NPK",
+        "Only texture"
+      ],
+      "answer": "Moisture, NPK"
+    },
+    {
+      "question": "Acoustic sensors detect:",
+      "options": [
+        "Animal sounds only",
+        "Wind speed",
+        "Illegal logging sounds",
+        "Rainfall"
+      ],
+      "answer": "Illegal logging sounds"
+    },
+    {
+      "question": "Wearable sensors track:",
+      "options": [
+        "Personal pollutant exposure",
+        "Heart rate only",
+        "Steps only",
+        "Sleep patterns only"
+      ],
+      "answer": "Personal pollutant exposure"
+    },
+    {
+      "question": "LSTM models predict:",
+      "options": [
+        "Stock market",
+        "Air quality trends",
+        "Election results",
+        "Sports outcomes"
+      ],
+      "answer": "Air quality trends"
+    },
+    {
+      "question": "Digital twins simulate:",
+      "options": [
+        "Real cities",
+        "Ecosystems",
+        "Water treatment systems",
+        "Weather patterns"
+      ],
+      "answer": "Water treatment systems"
+    },
+    {
+      "question": "E-noses detect:",
+      "options": [
+        "Hazardous gases",
+        "Pleasant smells",
+        "Humidity",
+        "Temperature"
+      ],
+      "answer": "Hazardous gases"
+    },
+    {
+      "question": "Cloud EHS platforms manage:",
+      "options": [
+        "Social media accounts",
+        "Environmental data",
+        "Financial data",
+        "Personal photos"
+      ],
+      "answer": "Environmental data"
+    },
+    {
+      "question": "Smart waste systems use:",
+      "options": [
+        "Manual collection alerts",
+        "Scheduled pickups only",
+        "Bin-fill sensors",
+        "No sensors"
+      ],
+      "answer": "Bin-fill sensors"
+    },
+    {
+      "question": "Satellite AI detects:",
+      "options": [
+        "Individual animals",
+        "Small insects",
+        "Deforestation",
+        "Underground minerals"
+      ],
+      "answer": "Deforestation"
+    },
+    {
+      "question": "IIT Kharagpur case study predicts:",
+      "options": [
+        "Arsenic contamination",
+        "Air pollution in Delhi",
+        "Floods in Mumbai",
+        "Droughts in Rajasthan"
+      ],
+      "answer": "Arsenic contamination"
+    },
+    {
+      "question": "Ocean Cleanup uses AI to map:",
+      "options": [
+        "Fish populations",
+        "Ocean currents",
+        "Plastic pollution",
+        "Coral reefs"
+      ],
+      "answer": "Plastic pollution"
+    },
+    {
+      "question": "Remote sensors help in:",
+      "options": [
+        "Hard-to-reach areas",
+        "Easy-to-access areas",
+        "Urban areas only",
+        "Indoors only"
+      ],
+      "answer": "Hard-to-reach areas"
+    },
+    {
+      "question": "IoT reduces costs by:",
+      "options": [
+        "Using more manual labor",
+        "Increasing equipment needs",
+        "Minimizing site visits",
+        "Generating more data to store"
+      ],
+      "answer": "Minimizing site visits"
+    },
+    {
+      "question": "AI early warning systems alert for:",
+      "options": [
+        "Good weather",
+        "Air pollution",
+        "Traffic jams",
+        "Sales discounts"
+      ],
+      "answer": "Air pollution"
+    },
+    {
+      "question": "IoT predictive analysis forecasts:",
+      "options": [
+        "Past events",
+        "Current conditions only",
+        "Trends & future risks",
+        "It cannot forecast"
+      ],
+      "answer": "Trends & future risks"
+    },
+    {
+      "question": "AI + drones help in:",
+      "options": [
+        "Water delivery",
+        "Package delivery",
+        "Land-use mapping",
+        "Internet service"
+      ],
+      "answer": "Land-use mapping"
+    },
+    {
+      "question": "AI supports policies via:",
+      "options": [
+        "Data insights",
+        "Public opinion",
+        "Guesswork",
+        "Political lobbying"
+      ],
+      "answer": "Data insights"
+    },
+    {
+      "question": "Main goal of monitoring:",
+      "options": [
+        "Data collection for its own sake",
+        "Public health protection",
+        "Generating reports",
+        "Testing new technology"
+      ],
+      "answer": "Public health protection"
+    },
+    {
+      "question": "IoT pollutant detection helps in:",
+      "options": [
+        "Late hazard detection",
+        "Ignoring hazards",
+        "Early hazard prevention",
+        "Creating hazards"
+      ],
+      "answer": "Early hazard prevention"
+    },
+    {
+      "question": "The word \"energy\" is derived from the Greek word meaning:",
+      "options": [
+        "en-ergon",
+        "ex-ergon",
+        "endo-gon",
+        "exo-gon"
+      ],
+      "answer": "en-ergon"
+    },
+    {
+      "question": "Solar energy can be used in two main forms:",
+      "options": [
+        "Kinetic & Potential",
+        "Thermal & Photovoltaic",
+        "Chemical & Nuclear",
+        "Mechanical & Electrical"
+      ],
+      "answer": "Thermal & Photovoltaic"
+    },
+    {
+      "question": "Indirect solar energy includes:",
+      "options": [
+        "Geothermal, nuclear",
+        "Fossil fuels",
+        "Wind, hydro, biomass",
+        "Tidal energy"
+      ],
+      "answer": "Wind, hydro, biomass"
+    },
+    {
+      "question": "Solar cookers use which principle?",
+      "options": [
+        "Greenhouse effect",
+        "Photoelectric effect",
+        "Thermodynamic cycle",
+        "Nuclear fission"
+      ],
+      "answer": "Greenhouse effect"
+    },
+    {
+      "question": "Which part of the solar cooker traps heat?",
+      "options": [
+        "Reflector",
+        "Glass cover",
+        "Black interior",
+        "Insulation"
+      ],
+      "answer": "Glass cover"
+    },
+    {
+      "question": "Active solar systems require:",
+      "options": [
+        "No external power",
+        "Only sunlight",
+        "External pumps/fans",
+        "Manual operation"
+      ],
+      "answer": "External pumps/fans"
+    },
+    {
+      "question": "Flat plate collectors are used in:",
+      "options": [
+        "Solar water heaters",
+        "Solar cookers",
+        "PV panels",
+        "Solar furnaces"
+      ],
+      "answer": "Solar water heaters"
+    },
+    {
+      "question": "PV cells convert solar energy into:",
+      "options": [
+        "AC electricity",
+        "DC electricity",
+        "Heat",
+        "Mechanical energy"
+      ],
+      "answer": "DC electricity"
+    },
+    {
+      "question": "PV cell material commonly used:",
+      "options": [
+        "Silicon",
+        "Copper",
+        "Aluminum",
+        "Germanium"
+      ],
+      "answer": "Silicon"
+    },
+    {
+      "question": "Efficiency of concentrating collectors is high because they:",
+      "options": [
+        "Use more area",
+        "Are black in color",
+        "Focus sunlight to a point",
+        "Are passive systems"
+      ],
+      "answer": "Focus sunlight to a point"
+    },
+    {
+      "question": "Biggest solar park in India:",
+      "options": [
+        "Pavagada Solar Park",
+        "Bhadla Solar Park",
+        "Kurnool Ultra Mega Solar Park",
+        "NP Kunta"
+      ],
+      "answer": "Bhadla Solar Park"
+    },
+    {
+      "question": "Photovoltaic cells work on:",
+      "options": [
+        "Photoelectric effect",
+        "Greenhouse effect",
+        "Thermodynamic effect",
+        "Chemical effect"
+      ],
+      "answer": "Photoelectric effect"
+    },
+    {
+      "question": "In PV panels, DC must be converted to AC using:",
+      "options": [
+        "Transformer",
+        "Rectifier",
+        "Inverter",
+        "Generator"
+      ],
+      "answer": "Inverter"
+    },
+    {
+      "question": "Passive solar design includes:",
+      "options": [
+        "PV panels",
+        "Sun-facing windows",
+        "Solar water heaters",
+        "Pumps and fans"
+      ],
+      "answer": "Sun-facing windows"
+    },
+    {
+      "question": "Solar energy is what type of resource?",
+      "options": [
+        "Renewable",
+        "Non-renewable",
+        "Finite",
+        "Exhaustible"
+      ],
+      "answer": "Renewable"
+    },
+    {
+      "question": "Which metal is used to absorb heat in flat plate collectors?",
+      "options": [
+        "Aluminum",
+        "Steel",
+        "Copper",
+        "Silver"
+      ],
+      "answer": "Copper"
+    },
+    {
+      "question": "Solar cookers use which colour inside?",
+      "options": [
+        "Black",
+        "White",
+        "Silver",
+        "Green"
+      ],
+      "answer": "Black"
+    },
+    {
+      "question": "Which is indirect solar?",
+      "options": [
+        "PV cells",
+        "Solar thermal",
+        "Fossil fuels",
+        "Geothermal"
+      ],
+      "answer": "Fossil fuels"
+    },
+    {
+      "question": "Thermal solar systems convert sunlight into:",
+      "options": [
+        "Electricity",
+        "Heat",
+        "Light",
+        "Motion"
+      ],
+      "answer": "Heat"
+    },
+    {
+      "question": "Solar furnaces use:",
+      "options": [
+        "Parabolic reflectors",
+        "Flat mirrors",
+        "Lenses",
+        "PV cells"
+      ],
+      "answer": "Parabolic reflectors"
+    },
+    {
+      "question": "Hydroelectric power converts:",
+      "options": [
+        "Kinetic energy → electricity",
+        "Potential energy → electricity",
+        "Chemical energy → electricity",
+        "Heat energy → electricity"
+      ],
+      "answer": "Potential energy → electricity"
+    },
+    {
+      "question": "First hydroelectric plant started in:",
+      "options": [
+        "1902, Niagara Falls",
+        "1895, Darjeeling",
+        "1882, Fox River",
+        "1920, London"
+      ],
+      "answer": "1882, Fox River"
+    },
+    {
+      "question": "Penstock carries:",
+      "options": [
+        "Water to turbine",
+        "Electricity from generator",
+        "Waste water",
+        "Cooling oil"
+      ],
+      "answer": "Water to turbine"
+    },
+    {
+      "question": "Hydropower accounts for ____ of global electricity:",
+      "options": [
+        "<5%",
+        ">18%",
+        ">50%",
+        "1%"
+      ],
+      "answer": ">18%"
+    },
+    {
+      "question": "Pumped storage plants use:",
+      "options": [
+        "One reservoir",
+        "No reservoir",
+        "Two reservoirs",
+        "An ocean"
+      ],
+      "answer": "Two reservoirs"
+    },
+    {
+      "question": "Hydropower efficiency is:",
+      "options": [
+        ">80%",
+        "50-60%",
+        "20-30%",
+        "<10%"
+      ],
+      "answer": ">80%"
+    },
+    {
+      "question": "Disadvantage of dams:",
+      "options": [
+        "Produces clean energy",
+        "Relocation of people",
+        "Provides water for irrigation",
+        "Controls floods"
+      ],
+      "answer": "Relocation of people"
+    },
+    {
+      "question": "Reservoir water is stored at:",
+      "options": [
+        "Lower elevation",
+        "Sea level",
+        "Higher elevation",
+        "Same level as river"
+      ],
+      "answer": "Higher elevation"
+    },
+    {
+      "question": "Water returns to river after:",
+      "options": [
+        "Evaporation",
+        "Passing turbine",
+        "Being treated",
+        "Cooling down"
+      ],
+      "answer": "Passing turbine"
+    },
+    {
+      "question": "Hydropower is:",
+      "options": [
+        "Renewable",
+        "Non-renewable",
+        "Expensive",
+        "Polluting"
+      ],
+      "answer": "Renewable"
+    },
+    {
+      "question": "Hydropower plants run for:",
+      "options": [
+        "5-10 years",
+        "10-20 years",
+        "40–50 years",
+        "1-2 years"
+      ],
+      "answer": "40–50 years"
+    },
+    {
+      "question": "Opening dam gates controls:",
+      "options": [
+        "Electricity output",
+        "Water temperature",
+        "Fish migration",
+        "Dam safety only"
+      ],
+      "answer": "Electricity output"
+    },
+    {
+      "question": "Small hydropower using natural flow is called:",
+      "options": [
+        "Reservoir type",
+        "Pumped storage",
+        "Run-of-river",
+        "Dam type"
+      ],
+      "answer": "Run-of-river"
+    },
+    {
+      "question": "One benefit of dams:",
+      "options": [
+        "Irrigation",
+        "Habitat destruction",
+        "Methane emission",
+        "Displacement of people"
+      ],
+      "answer": "Irrigation"
+    },
+    {
+      "question": "Flooding due to dams causes:",
+      "options": [
+        "Increased biodiversity",
+        "Habitat loss",
+        "Soil formation",
+        "Afforestation"
+      ],
+      "answer": "Habitat loss"
+    },
+    {
+      "question": "Wind is a form of:",
+      "options": [
+        "Geothermal energy",
+        "Indirect solar energy",
+        "Nuclear energy",
+        "Chemical energy"
+      ],
+      "answer": "Indirect solar energy"
+    },
+    {
+      "question": "Modern windmills convert:",
+      "options": [
+        "Electrical → kinetic",
+        "Mechanical → electrical",
+        "Kinetic → mechanical → electrical",
+        "Kinetic → heat"
+      ],
+      "answer": "Kinetic → mechanical → electrical"
+    },
+    {
+      "question": "Horizontal axis turbines are:",
+      "options": [
+        "More efficient",
+        "Less efficient",
+        "Not used anymore",
+        "Used for small scale only"
+      ],
+      "answer": "More efficient"
+    },
+    {
+      "question": "Vertical axis turbines have axis:",
+      "options": [
+        "Horizontal",
+        "Inclined",
+        "Vertical",
+        "No axis"
+      ],
+      "answer": "Vertical"
+    },
+    {
+      "question": "A group of wind turbines is called:",
+      "options": [
+        "Wind farm",
+        "Wind garden",
+        "Wind city",
+        "Turbine park"
+      ],
+      "answer": "Wind farm"
+    },
+    {
+      "question": "India ranks ___ in wind power globally:",
+      "options": [
+        "1st",
+        "5th",
+        "10th",
+        "4th"
+      ],
+      "answer": "4th"
+    },
+    {
+      "question": "Largest wind producing states:",
+      "options": [
+        "Kerala & Punjab",
+        "Rajasthan & MP",
+        "Tamil Nadu & Gujarat",
+        "UP & Bihar"
+      ],
+      "answer": "Tamil Nadu & Gujarat"
+    },
+    {
+      "question": "Wind energy is:",
+      "options": [
+        "Renewable & non-polluting",
+        "Non-renewable",
+        "Polluting",
+        "Unreliable & polluting"
+      ],
+      "answer": "Renewable & non-polluting"
+    },
+    {
+      "question": "Main disadvantage:",
+      "options": [
+        "High pollution",
+        "Unreliable wind speeds",
+        "High running cost",
+        "Uses a lot of water"
+      ],
+      "answer": "Unreliable wind speeds"
+    },
+    {
+      "question": "Windmills cause:",
+      "options": [
+        "Air pollution",
+        "Water pollution",
+        "Bird & bat deaths",
+        "Soil erosion"
+      ],
+      "answer": "Bird & bat deaths"
+    },
+    {
+      "question": "Windmills generate:",
+      "options": [
+        "Noise pollution",
+        "No noise",
+        "Light pollution",
+        "Chemical pollution"
+      ],
+      "answer": "Noise pollution"
+    },
+    {
+      "question": "Best locations for wind farms are:",
+      "options": [
+        "Dense cities",
+        "Thick forests",
+        "Remote windy areas",
+        "Calm valleys"
+      ],
+      "answer": "Remote windy areas"
+    },
+    {
+      "question": "Windmill blades spin due to:",
+      "options": [
+        "An engine",
+        "Moving air",
+        "Solar power",
+        "Electricity"
+      ],
+      "answer": "Moving air"
+    },
+    {
+      "question": "Efficiency of wind energy depends on:",
+      "options": [
+        "Wind speed",
+        "Temperature",
+        "Humidity",
+        "Time of day"
+      ],
+      "answer": "Wind speed"
+    },
+    {
+      "question": "Windmill interference affects:",
+      "options": [
+        "Car traffic",
+        "Bird migration only",
+        "TV/radio signals",
+        "Internet speed"
+      ],
+      "answer": "TV/radio signals"
+    },
+    {
+      "question": "OTEC requires minimum temperature difference of:",
+      "options": [
+        "10°C",
+        "20°C",
+        "30°C",
+        "40°C"
+      ],
+      "answer": "20°C"
+    },
+    {
+      "question": "OTEC is most effective in:",
+      "options": [
+        "Tropics",
+        "Polar regions",
+        "Temperate regions",
+        "Deserts"
+      ],
+      "answer": "Tropics"
+    },
+    {
+      "question": "Closed-cycle OTEC uses:",
+      "options": [
+        "Water",
+        "Air",
+        "Ammonia",
+        "Methane"
+      ],
+      "answer": "Ammonia"
+    },
+    {
+      "question": "Open-cycle OTEC produces:",
+      "options": [
+        "Desalinated water",
+        "Salt water",
+        "Hot water",
+        "Steam only"
+      ],
+      "answer": "Desalinated water"
+    },
+    {
+      "question": "Efficiency of OTEC is:",
+      "options": [
+        "20-30%",
+        "10-15%",
+        "1–3%",
+        ">40%"
+      ],
+      "answer": "1–3%"
+    },
+    {
+      "question": "Ocean thermal energy is:",
+      "options": [
+        "Renewable & clean",
+        "Non-renewable",
+        "Polluting",
+        "Expensive and dirty"
+      ],
+      "answer": "Renewable & clean"
+    },
+    {
+      "question": "OTEC uses temperature difference between:",
+      "options": [
+        "Air and water",
+        "Surface & deep water",
+        "Day and night",
+        "Summer and winter"
+      ],
+      "answer": "Surface & deep water"
+    },
+    {
+      "question": "Open-cycle requires:",
+      "options": [
+        "Low-pressure chamber",
+        "High-pressure chamber",
+        "No chamber",
+        "A sealed container"
+      ],
+      "answer": "Low-pressure chamber"
+    },
+    {
+      "question": "Warm water heats:",
+      "options": [
+        "The deep water",
+        "The air",
+        "Working fluid",
+        "The turbine directly"
+      ],
+      "answer": "Working fluid"
+    },
+    {
+      "question": "OTEC plants are often:",
+      "options": [
+        "Land-based",
+        "Floating plants",
+        "Submarine",
+        "Underground"
+      ],
+      "answer": "Floating plants"
+    },
+    {
+      "question": "Geothermal energy comes from:",
+      "options": [
+        "The sun",
+        "The ocean",
+        "Earth's interior heat",
+        "Wind"
+      ],
+      "answer": "Earth's interior heat"
+    },
+    {
+      "question": "Temperature increases by 1°C every:",
+      "options": [
+        "35–40 m",
+        "10-15 m",
+        "100-120 m",
+        "1-2 m"
+      ],
+      "answer": "35–40 m"
+    },
+    {
+      "question": "Hot springs & geysers are sources of:",
+      "options": [
+        "Solar energy",
+        "Geothermal energy",
+        "Hydro energy",
+        "Wind energy"
+      ],
+      "answer": "Geothermal energy"
+    }
+  ]
+}

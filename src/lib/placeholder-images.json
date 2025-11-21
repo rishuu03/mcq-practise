@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "auth-background",
+      "description": "A lush green forest canopy seen from above.",
+      "imageUrl": "https://images.unsplash.com/photo-1532415914860-f6ee7c74c9fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmb3Jlc3QlMjBjYW5vcHl8ZW58MHx8fHwxNzYzNzAwMDI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "forest canopy"
+    },
+    {
+      "id": "quiz-background",
+      "description": "A winding road through a sunlit forest, representing a learning journey.",
+      "imageUrl": "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "learning journey"
+    }
+  ]
+}

@@ -1,0 +1,954 @@
+{
+  "questions": [
+    {
+      "question": "Facilitation leads to:",
+      "options": [
+        "Species replacement",
+        "Inhibition of other species",
+        "No change in community",
+        "Decrease in diversity"
+      ],
+      "answer": "Species replacement"
+    },
+    {
+      "question": "Succession increases:",
+      "options": [
+        "Soil erosion",
+        "Species competition",
+        "Biomass & biodiversity",
+        "Disturbance frequency"
+      ],
+      "answer": "Biomass & biodiversity"
+    },
+    {
+      "question": "Climax community depends on:",
+      "options": [
+        "Climate",
+        "Only pioneer species",
+        "Only soil type",
+        "Random chance"
+      ],
+      "answer": "Climate"
+    },
+    {
+      "question": "Hydrarch succession begins in:",
+      "options": [
+        "Deserts",
+        "Forests",
+        "Water bodies",
+        "Grasslands"
+      ],
+      "answer": "Water bodies"
+    },
+    {
+      "question": "Xerarch succession begins in:",
+      "options": [
+        "Ponds",
+        "Dry habitat (rock)",
+        "Marshes",
+        "Oceans"
+      ],
+      "answer": "Dry habitat (rock)"
+    },
+    {
+      "question": "Biodiversity means:",
+      "options": [
+        "Uniformity of life",
+        "Number of individuals",
+        "Variety of life forms",
+        "A single species"
+      ],
+      "answer": "Variety of life forms"
+    },
+    {
+      "question": "Levels of biodiversity include:",
+      "options": [
+        "Genetic, species, ecosystem",
+        "Individual, population, community",
+        "Local, regional, global",
+        "Micro, meso, macro"
+      ],
+      "answer": "Genetic, species, ecosystem"
+    },
+    {
+      "question": "Genetic diversity refers to:",
+      "options": [
+        "Variety of ecosystems",
+        "Variation within species",
+        "Number of species",
+        "Different food webs"
+      ],
+      "answer": "Variation within species"
+    },
+    {
+      "question": "Species diversity refers to:",
+      "options": [
+        "Genetic variation",
+        "Variety of habitats",
+        "Variety of species in an area",
+        "Ecosystem processes"
+      ],
+      "answer": "Variety of species in an area"
+    },
+    {
+      "question": "Ecosystem diversity refers to:",
+      "options": [
+        "Variety of habitats/ecosystems",
+        "Number of individuals in a species",
+        "Genetic makeup of a population",
+        "Species richness only"
+      ],
+      "answer": "Variety of habitats/ecosystems"
+    },
+    {
+      "question": "Biodiversity supports:",
+      "options": [
+        "Pollution",
+        "Instability",
+        "Stability of ecosystems",
+        "Homogeneity"
+      ],
+      "answer": "Stability of ecosystems"
+    },
+    {
+      "question": "Keystone species means:",
+      "options": [
+        "Species with major ecosystem role",
+        "Most abundant species",
+        "Least important species",
+        "Invasive species"
+      ],
+      "answer": "Species with major ecosystem role"
+    },
+    {
+      "question": "More biodiversity =",
+      "options": [
+        "Lower resilience",
+        "Higher resilience",
+        "No effect on resilience",
+        "Instability"
+      ],
+      "answer": "Higher resilience"
+    },
+    {
+      "question": "Hotspots include species that are:",
+      "options": [
+        "Common + widespread",
+        "Invasive + abundant",
+        "Endemic + threatened",
+        "Only plants"
+      ],
+      "answer": "Endemic + threatened"
+    },
+    {
+      "question": "IUCN stands for:",
+      "options": [
+        "International Union for Conservation of Nature",
+        "Indian Union for Conservation of Nature",
+        "International Union of Chemical Networks",
+        "Integrated Union for Conservation of Nature"
+      ],
+      "answer": "International Union for Conservation of Nature"
+    },
+    {
+      "question": "Main cause of biodiversity loss:",
+      "options": [
+        "Natural selection",
+        "Climate stability",
+        "Habitat destruction",
+        "Afforestation"
+      ],
+      "answer": "Habitat destruction"
+    },
+    {
+      "question": "Invasive species cause:",
+      "options": [
+        "Increased biodiversity",
+        "Competition + displacement",
+        "No effect",
+        "Habitat creation"
+      ],
+      "answer": "Competition + displacement"
+    },
+    {
+      "question": "Overexploitation includes:",
+      "options": [
+        "Poaching & overfishing",
+        "Conservation efforts",
+        "Sustainable harvesting",
+        "Ecotourism"
+      ],
+      "answer": "Poaching & overfishing"
+    },
+    {
+      "question": "Ecosystem services include:",
+      "options": [
+        "Pollution",
+        "Pollination, nutrient cycling",
+        "Habitat destruction",
+        "Resource depletion"
+      ],
+      "answer": "Pollination, nutrient cycling"
+    },
+    {
+      "question": "Sacred groves are:",
+      "options": [
+        "Industrial parks",
+        "Urban gardens",
+        "Community-protected forests",
+        "Agricultural fields"
+      ],
+      "answer": "Community-protected forests"
+    },
+    {
+      "question": "Climate change causes:",
+      "options": [
+        "Species range shifts",
+        "Habitat stability",
+        "Decreased extinction rates",
+        "Increased genetic diversity"
+      ],
+      "answer": "Species range shifts"
+    },
+    {
+      "question": "Biodiversity hotspot example (India):",
+      "options": [
+        "Thar Desert",
+        "Gangetic Plains",
+        "Western Ghats",
+        "Rann of Kutch"
+      ],
+      "answer": "Western Ghats"
+    },
+    {
+      "question": "Pollution reduces biodiversity by:",
+      "options": [
+        "Creating new niches",
+        "Destroying habitats",
+        "Increasing food sources",
+        "Promoting adaptation"
+      ],
+      "answer": "Destroying habitats"
+    },
+    {
+      "question": "Genetic diversity is crucial for:",
+      "options": [
+        "Adaptation to change",
+        "Maintaining uniformity",
+        "Short-term survival only",
+        "Aesthetic value"
+      ],
+      "answer": "Adaptation to change"
+    },
+    {
+      "question": "Endemic species are:",
+      "options": [
+        "Found everywhere",
+        "Invasive species",
+        "Found only in one region",
+        "Extinct species"
+      ],
+      "answer": "Found only in one region"
+    },
+    {
+      "question": "India has how many biodiversity hotspots?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Biodiversity increases:",
+      "options": [
+        "Productivity of ecosystems",
+        "Vulnerability to disease",
+        "Soil erosion",
+        "Pollution levels"
+      ],
+      "answer": "Productivity of ecosystems"
+    },
+    {
+      "question": "Anthropogenic threats include:",
+      "options": [
+        "Volcanic eruptions",
+        "Earthquakes",
+        "Deforestation, mining",
+        "Floods"
+      ],
+      "answer": "Deforestation, mining"
+    },
+    {
+      "question": "Highest biodiversity found in:",
+      "options": [
+        "Arctic Tundra",
+        "Tropical rainforests",
+        "Deserts",
+        "Temperate grasslands"
+      ],
+      "answer": "Tropical rainforests"
+    },
+    {
+      "question": "Biodiversity loss affects:",
+      "options": [
+        "Food security",
+        "Economic stability only",
+        "Only wild species",
+        "Only plants"
+      ],
+      "answer": "Food security"
+    },
+    {
+      "question": "Coral bleaching is caused by:",
+      "options": [
+        "Ocean cooling",
+        "Increased fish populations",
+        "Ocean warming",
+        "Increased salinity"
+      ],
+      "answer": "Ocean warming"
+    },
+    {
+      "question": "Soil erosion reduces:",
+      "options": [
+        "Species richness",
+        "Water pollution",
+        "Landslides",
+        "Desertification"
+      ],
+      "answer": "Species richness"
+    },
+    {
+      "question": "Biodiversity conservation aims to:",
+      "options": [
+        "Exploit natural resources",
+        "Maintain ecosystem balance",
+        "Promote monoculture",
+        "Introduce invasive species"
+      ],
+      "answer": "Maintain ecosystem balance"
+    },
+    {
+      "question": "Largest biodiversity region of India:",
+      "options": [
+        "Western Ghats",
+        "Eastern Ghats",
+        "Himalayas",
+        "Andaman & Nicobar Islands"
+      ],
+      "answer": "Himalayas"
+    },
+    {
+      "question": "Genetic erosion results from:",
+      "options": [
+        "Monoculture farming",
+        "Crop rotation",
+        "Organic farming",
+        "Agroforestry"
+      ],
+      "answer": "Monoculture farming"
+    },
+    {
+      "question": "Bisphenol-A (BPA) is used in:",
+      "options": [
+        "Plastics & food containers",
+        "Pesticides",
+        "Fertilizers",
+        "Medicines"
+      ],
+      "answer": "Plastics & food containers"
+    },
+    {
+      "question": "BPA acts as:",
+      "options": [
+        "Neurotoxin",
+        "Carcinogen",
+        "Endocrine disruptor",
+        "Mutagen"
+      ],
+      "answer": "Endocrine disruptor"
+    },
+    {
+      "question": "BPA mimics which hormone?",
+      "options": [
+        "Thyroid",
+        "Estrogen",
+        "Testosterone",
+        "Insulin"
+      ],
+      "answer": "Estrogen"
+    },
+    {
+      "question": "BPA exposure happens through:",
+      "options": [
+        "Food & drink contact",
+        "Inhalation only",
+        "Skin absorption only",
+        "Water only"
+      ],
+      "answer": "Food & drink contact"
+    },
+    {
+      "question": "Mercury exists in:",
+      "options": [
+        "Only organic form",
+        "Elemental, inorganic, organic",
+        "Only liquid form",
+        "Only solid form"
+      ],
+      "answer": "Elemental, inorganic, organic"
+    },
+    {
+      "question": "Organic mercury example:",
+      "options": [
+        "Mercury chloride",
+        "Cinnabar",
+        "Methylmercury",
+        "Elemental mercury"
+      ],
+      "answer": "Methylmercury"
+    },
+    {
+      "question": "Mercury enters humans through:",
+      "options": [
+        "Fish consumption",
+        "Breathing air",
+        "Drinking pure water",
+        "Eating vegetables"
+      ],
+      "answer": "Fish consumption"
+    },
+    {
+      "question": "Minamata disease caused by:",
+      "options": [
+        "Lead poisoning",
+        "Arsenic poisoning",
+        "Methylmercury poisoning",
+        "Cadmium poisoning"
+      ],
+      "answer": "Methylmercury poisoning"
+    },
+    {
+      "question": "BPA causes:",
+      "options": [
+        "Respiratory issues",
+        "Reproductive disorders",
+        "Skin diseases",
+        "Hearing loss"
+      ],
+      "answer": "Reproductive disorders"
+    },
+    {
+      "question": "Mercury affects:",
+      "options": [
+        "Digestive system",
+        "Skeletal system",
+        "Nervous system",
+        "Muscular system"
+      ],
+      "answer": "Nervous system"
+    },
+    {
+      "question": "BPA found commonly in:",
+      "options": [
+        "Thermal receipts",
+        "Fruits and vegetables",
+        "Glass containers",
+        "Cotton clothing"
+      ],
+      "answer": "Thermal receipts"
+    },
+    {
+      "question": "Major mercury emission source:",
+      "options": [
+        "Vehicle exhaust",
+        "Coal burning",
+        "Agriculture",
+        "Nuclear power plants"
+      ],
+      "answer": "Coal burning"
+    },
+    {
+      "question": "BPA exposure higher in:",
+      "options": [
+        "Glass bottle users",
+        "Steel bottle users",
+        "Plastic bottle users",
+        "Ceramic cup users"
+      ],
+      "answer": "Plastic bottle users"
+    },
+    {
+      "question": "Mercury accumulates through:",
+      "options": [
+        "Biomagnification",
+        "Biodegradation",
+        "Bioaccumulation in plants",
+        "Dilution"
+      ],
+      "answer": "Biomagnification"
+    },
+    {
+      "question": "BPA-free alternatives include:",
+      "options": [
+        "PVC plastics",
+        "Polycarbonate",
+        "Glass & stainless steel",
+        "All plastics"
+      ],
+      "answer": "Glass & stainless steel"
+    },
+    {
+      "question": "Mercury poisoning damages:",
+      "options": [
+        "Brain & kidneys",
+        "Liver & spleen",
+        "Heart & lungs",
+        "Bones & muscles"
+      ],
+      "answer": "Brain & kidneys"
+    },
+    {
+      "question": "Main risk group for mercury:",
+      "options": [
+        "Elderly men",
+        "Teenagers",
+        "Pregnant women",
+        "Athletes"
+      ],
+      "answer": "Pregnant women"
+    },
+    {
+      "question": "BPA leaching increases with:",
+      "options": [
+        "Heat",
+        "Cold",
+        "Darkness",
+        "Age of plastic"
+      ],
+      "answer": "Heat"
+    },
+    {
+      "question": "Mercury pollution affects:",
+      "options": [
+        "Terrestrial ecosystems",
+        "Aquatic ecosystems",
+        "Desert ecosystems",
+        "Urban ecosystems"
+      ],
+      "answer": "Aquatic ecosystems"
+    },
+    {
+      "question": "BPA regulation includes:",
+      "options": [
+        "Banning all plastics",
+        "No regulations",
+        "Limiting in baby bottles",
+        "Only in industrial use"
+      ],
+      "answer": "Limiting in baby bottles"
+    },
+    {
+      "question": "In-situ conservation means:",
+      "options": [
+        "Protect species in natural habitat",
+        "Protect species in labs",
+        "Cryopreservation",
+        "Relocation of species"
+      ],
+      "answer": "Protect species in natural habitat"
+    },
+    {
+      "question": "Example of in-situ:",
+      "options": [
+        "Zoo",
+        "Seed bank",
+        "National parks",
+        "Botanical garden"
+      ],
+      "answer": "National parks"
+    },
+    {
+      "question": "Ex-situ conservation means:",
+      "options": [
+        "In the wild",
+        "Conservation outside natural habitat",
+        "On-site conservation",
+        "Habitat restoration"
+      ],
+      "answer": "Conservation outside natural habitat"
+    },
+    {
+      "question": "Ex-situ example:",
+      "options": [
+        "Zoos & botanical gardens",
+        "Biosphere reserves",
+        "Wildlife sanctuaries",
+        "National parks"
+      ],
+      "answer": "Zoos & botanical gardens"
+    },
+    {
+      "question": "Biosphere reserves include:",
+      "options": [
+        "Only core zone",
+        "Only buffer zone",
+        "Core, buffer, transition zones",
+        "Only transition zone"
+      ],
+      "answer": "Core, buffer, transition zones"
+    },
+    {
+      "question": "India's first national park:",
+      "options": [
+        "Jim Corbett NP",
+        "Kaziranga NP",
+        "Kanha NP",
+        "Bandipur NP"
+      ],
+      "answer": "Jim Corbett NP"
+    },
+    {
+      "question": "Hotspot criteria:",
+      "options": [
+        "High species richness",
+        "High endemism + high threat",
+        "Large area",
+        "Presence of keystone species"
+      ],
+      "answer": "High endemism + high threat"
+    },
+    {
+      "question": "Red Data Book includes:",
+      "options": [
+        "All species",
+        "Extinct species only",
+        "Threatened species",
+        "Only plant species"
+      ],
+      "answer": "Threatened species"
+    },
+    {
+      "question": "Protected areas aim to:",
+      "options": [
+        "Conserve biodiversity",
+        "Promote tourism only",
+        "Generate revenue",
+        "Conduct research only"
+      ],
+      "answer": "Conserve biodiversity"
+    },
+    {
+      "question": "Gene banks store:",
+      "options": [
+        "Live animals",
+        "Whole plants",
+        "Seeds & genetic material",
+        "Herbarium sheets"
+      ],
+      "answer": "Seeds & genetic material"
+    },
+    {
+      "question": "Sacred groves protect:",
+      "options": [
+        "Indigenous species",
+        "Exotic species",
+        "Agricultural crops",
+        "Domestic animals"
+      ],
+      "answer": "Indigenous species"
+    },
+    {
+      "question": "Wildlife corridors connect:",
+      "options": [
+        "Cities",
+        "Habitat fragments",
+        "Rivers",
+        "Countries"
+      ],
+      "answer": "Habitat fragments"
+    },
+    {
+      "question": "Ex-situ advantage:",
+      "options": [
+        "Natural evolution",
+        "Large populations",
+        "Protection from extinction",
+        "Low cost"
+      ],
+      "answer": "Protection from extinction"
+    },
+    {
+      "question": "In-situ promotes:",
+      "options": [
+        "Natural adaptation",
+        "Genetic uniformity",
+        "Captive breeding",
+        "Isolation from environment"
+      ],
+      "answer": "Natural adaptation"
+    },
+    {
+      "question": "India has ___ biosphere reserves:",
+      "options": [
+        "10",
+        "18",
+        "25",
+        "12"
+      ],
+      "answer": "18"
+    },
+    {
+      "question": "Tiger reserves under:",
+      "options": [
+        "Project Tiger",
+        "Project Elephant",
+        "Project Rhino",
+        "Wildlife Protection Act"
+      ],
+      "answer": "Project Tiger"
+    },
+    {
+      "question": "Elephant reserves under:",
+      "options": [
+        "Project Tiger",
+        "Wildlife Act",
+        "Project Elephant",
+        "Forest Act"
+      ],
+      "answer": "Project Elephant"
+    },
+    {
+      "question": "Community reserves managed by:",
+      "options": [
+        "Government",
+        "Local people",
+        "NGOs",
+        "Private companies"
+      ],
+      "answer": "Local people"
+    },
+    {
+      "question": "National parks restrict:",
+      "options": [
+        "Human activity",
+        "Animal movement",
+        "Scientific research",
+        "Tourism"
+      ],
+      "answer": "Human activity"
+    },
+    {
+      "question": "Sanctuaries allow:",
+      "options": [
+        "Hunting",
+        "Industrial activity",
+        "Limited human use",
+        "No entry"
+      ],
+      "answer": "Limited human use"
+    },
+    {
+      "question": "Zoo breeding programs support:",
+      "options": [
+        "Reintroduction",
+        "Culling of animals",
+        "Export of animals",
+        "Only display"
+      ],
+      "answer": "Reintroduction"
+    },
+    {
+      "question": "UNESCO reserves protect:",
+      "options": [
+        "Local heritage",
+        "National monuments",
+        "Global ecosystems",
+        "Only cultural sites"
+      ],
+      "answer": "Global ecosystems"
+    },
+    {
+      "question": "Hotspots reduce due to:",
+      "options": [
+        "Afforestation",
+        "Deforestation",
+        "Conservation",
+        "Ecotourism"
+      ],
+      "answer": "Deforestation"
+    },
+    {
+      "question": "Genetic conservation includes:",
+      "options": [
+        "Zoos",
+        "National Parks",
+        "Seed banks",
+        "Sanctuaries"
+      ],
+      "answer": "Seed banks"
+    },
+    {
+      "question": "Conservation needed for:",
+      "options": [
+        "Sustainable development",
+        "Economic growth only",
+        "Aesthetic value only",
+        "Scientific study only"
+      ],
+      "answer": "Sustainable development"
+    },
+    {
+      "question": "Disaster means:",
+      "options": [
+        "A minor accident",
+        "A planned event",
+        "Sudden event causing large damage",
+        "A slow degradation process"
+      ],
+      "answer": "Sudden event causing large damage"
+    },
+    {
+      "question": "Types include:",
+      "options": [
+        "Natural & man-made",
+        "Only natural",
+        "Only man-made",
+        "Local & global"
+      ],
+      "answer": "Natural & man-made"
+    },
+    {
+      "question": "Earthquake measured in:",
+      "options": [
+        "Beaufort scale",
+        "Richter scale",
+        "Decibel scale",
+        "Saffir-Simpson scale"
+      ],
+      "answer": "Richter scale"
+    },
+    {
+      "question": "Cyclone measured by:",
+      "options": [
+        "Barometer",
+        "Anemometer",
+        "Wind speed",
+        "Richter scale"
+      ],
+      "answer": "Wind speed"
+    },
+    {
+      "question": "Flood caused by:",
+      "options": [
+        "Excess rainfall",
+        "Drought",
+        "Afforestation",
+        "Strong winds"
+      ],
+      "answer": "Excess rainfall"
+    },
+    {
+      "question": "Landslides caused by:",
+      "options": [
+        "Flat terrain",
+        "Slope failure",
+        "Strong buildings",
+        "Dry soil"
+      ],
+      "answer": "Slope failure"
+    },
+    {
+      "question": "Disaster cycle includes:",
+      "options": [
+        "Only response",
+        "Only recovery",
+        "Preparedness, response, recovery",
+        "Mitigation only"
+      ],
+      "answer": "Preparedness, response, recovery"
+    },
+    {
+      "question": "NDMA stands for:",
+      "options": [
+        "National Disaster Management Authority",
+        "National Disease Management Authority",
+        "Natural Disaster Mitigation Agency",
+        "National Development Management Agency"
+      ],
+      "answer": "National Disaster Management Authority"
+    },
+    {
+      "question": "Evacuation plans part of:",
+      "options": [
+        "Response",
+        "Preparedness",
+        "Recovery",
+        "Mitigation"
+      ],
+      "answer": "Preparedness"
+    },
+    {
+      "question": "First responders are:",
+      "options": [
+        "National army",
+        "International aid",
+        "Community & local teams",
+        "Government officials"
+      ],
+      "answer": "Community & local teams"
+    },
+    {
+      "question": "Earthquakes occur due to:",
+      "options": [
+        "Tectonic movement",
+        "Heavy rainfall",
+        "Volcanic ash",
+        "Strong winds"
+      ],
+      "answer": "Tectonic movement"
+    },
+    {
+      "question": "Cyclone formation needs:",
+      "options": [
+        "Cold ocean water",
+        "Dry air",
+        "Warm ocean water",
+        "High altitude"
+      ],
+      "answer": "Warm ocean water"
+    },
+    {
+      "question": "Tsunami caused by:",
+      "options": [
+        "Undersea earthquake",
+        "Hurricane",
+        "Tornado",
+        "Heavy rainfall"
+      ],
+      "answer": "Undersea earthquake"
+    },
+    {
+      "question": "Flood control includes:",
+      "options": [
+        "Deforestation",
+        "Embankments",
+        "Urbanization",
+        "Overgrazing"
+      ],
+      "answer": "Embankments"
+    },
+    {
+      "question": "Early warning systems:",
+      "options": [
+        "Increase fatalities",
+        "Have no effect",
+        "Reduce fatalities",
+        "Cause panic"
+      ],
+      "answer": "Reduce fatalities"
+    }
+  ]
+}
